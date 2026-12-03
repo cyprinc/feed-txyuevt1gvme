@@ -1,5 +1,176 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>X 早报</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/</link><atom:link href="https://cyprinc.github.io/feed-txyuevt1gvme/feed.xml" rel="self" type="application/rss+xml"/><description>每日 X 首页时间线摘要</description><language>zh-cn</language><lastBuildDate>Wed, 02 Dec 2026 06:37:52 -0800</lastBuildDate>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>X 早报</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/</link><atom:link href="https://cyprinc.github.io/feed-txyuevt1gvme/feed.xml" rel="self" type="application/rss+xml"/><description>每日 X 首页时间线摘要</description><language>zh-cn</language><lastBuildDate>Thu, 03 Dec 2026 06:35:47 -0800</lastBuildDate>
+<item><title>X 早报 · 2026-12-03（周四）</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-03.html</link><guid isPermaLink="true">https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-03.html</guid><pubDate>Thu, 03 Dec 2026 06:35:47 -0800</pubDate><description>X 早报 · 2026-12-03（周四），精选 42 条</description><content:encoded><![CDATA[<h1>X 早报 · 2026-12-03（周四）</h1>
+<h2>概览</h2>
+<p>今天时间线被“AI 破解密码学”的恐慌主导：NSA 与 CISA 要求国家安全系统立即迁移到后量子加密，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文联合呼吁各机构“尽快”升级；Cloudflare CEO Matthew Prince 称已获简报，“这不再是演习”。马斯克、Vitalik、Coinbase 的 Brian Armstrong、孙宇晨等纷纷表态，Vitalik 批评各方“含糊发帖”，呼吁以开放科学方式直接公布受影响的算法与程度。加密市场应声暴跌：比特币一度跌超 10% 至 5.3 万美元下方，ETH 跌向 1500 美元，MicroStrategy 跌 20%、Robinhood 跌 11%，而 Cloudflare、Palo Alto、CrowdStrike 等网络安全股集体大涨。AI 产业方面，OpenAI 与 SpaceX 达成协议将 GPT-6 全家族引入 xAI 的 Grok Build；日经称英伟达芯片出货因出口管制审查几乎停滞，黄仁勋将在参议院公开作证；特斯拉据报取消 AI4.5 芯片，银行开始折价出售数据中心贷款。宏观上，美国家庭持股占可支配收入比例创 309% 新高，10 月实际消费支出下滑，韩国 11 月出口同比翻倍；Salesforce 与 Snowflake 公布 Q3 财报。</p>
+<h2>AI 与密码学：后量子加密警报</h2>
+<h3>eastdakota (@eastdakota)</h3>
+<p>不要忽视这件事，也不要低估它。是的，我们收到了一些简报。是的，这是件大事。不，我们暂时还不能透露全部细节。但把加密系统迁移到后量子（或许更恰当的叫法是“后 AI”）标准，已经刻不容缓。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</span></font></small></p>
+<p>❤ 31,933 · <a href="https://x.com/eastdakota/status/2128329678633287903">原帖</a></p>
+<h3>unusual_whales (@unusual_whales)</h3>
+<p>突发：亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文发表联合声明，敦促各机构“尽快”切换到抗量子加密。<br/>该声明支持美国新发布的指导意见。NSA 表示，AI 对当今的加密并不构成迫在眉睫的威胁。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement urging organizations to switch to quantum-proof encryption &quot;as soon as possible.&quot;<br/>It backs new US guidance. The NSA says AI is not an immediate threat to today&#x27;s encryption.</span></font></small></p>
+<p>❤ 3,959 · <a href="https://x.com/unusual_whales/status/2128342318931693737">原帖</a></p>
+<h3>elonmusk (@elonmusk)</h3>
+<p>升级你的密码学方案非常重要。旧的协议已经不再安全。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Very important to upgrade your cryptography. Older protocols are no longer secure.</span></font></small></p>
+<p>❤ 50,407 · <a href="https://x.com/elonmusk/status/2128358091607642482">原帖</a></p>
+<h3>elonmusk (@elonmusk)</h3>
+<p>你的比特币是安全的（暂时）😂</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Ur btc is safe (for now) 😂</span></font></small></p>
+<p>❤ 53,698 · <a href="https://x.com/elonmusk/status/2128373091260633307">原帖</a></p>
+<h3>VitalikButerin (@VitalikButerin)</h3>
+<p>我真心觉得，过去一周的密码学相关公告，如果不是各种含糊其辞的暗示性发帖，而是以规范的开放科学方式直接公布结果，效果会好得多。<br/>（如果它“太危险而不能公开”——也就是说，假如它是一个软件漏洞，就够得上走负责任披露流程的标准，或者是这种东西的近亲前身——那至少直接说出哪些算法受影响、受影响到什么程度。但到目前为止，我们看到的东西离这个标准*差得远*。）<br/>现在这种做法正把密码学变成一场有毒的社交游戏：每个人都在拼命讨好、想方设法往泄密链条的上游爬。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：I really think the last week of cryptography announcements would have gone much better if instead of the vagueposting we just got the results directly in a proper open-science way.<br/>(and if it&#x27;s &quot;too dangerous to publish&quot;, meaning it meets the criteria that if it were a software vuln would merit a responsible disclosure process, or it&#x27;s a close precursor to such a thing, at least just come out and say which algos are affected and by how much. But so far nothing we&#x27;ve seen has some *anywhere close* to that standard)<br/>The current approach is turning cryptography into a toxic social game where everyone is trying to suck up and work their way higher up the leak chain.</span></font></small></p>
+<p>❤ 26,250 · <a href="https://x.com/VitalikButerin/status/2128284044098220408">原帖</a></p>
+<h3>tszzl (@tszzl)</h3>
+<p>一切都会好起来的。无论密码学发生什么，总有依然有效的公钥密码体系。人们会持续不断地“给整个星球打补丁”，我们所有的基础设施终将摆脱那些我们曾经因无知而未曾察觉的缺陷。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：everything is going to be fine. no matter what happens with cryptography there are public key cryptosystems that still work. people will Patch The Planet continuously and all our infrastructure will be rid of the flaws that we were once too ignorant to know were there</span></font></small></p>
+<p>❤ 5,224 · <a href="https://x.com/tszzl/status/2128385504391606483">原帖</a></p>
+<h3>brian_armstrong (@brian_armstrong)</h3>
+<p>在 Coinbase，我们多年来一直在为可能需要升级到后量子密码学的世界做准备。这些系统升级早已在顺利推进中。<br/>保持紧迫感是健康的，我也感谢 NSA 鼓励每个机构做好准备。<br/>这件事的影响远远超出加密货币。几乎每家大公司都在关键环节依赖密码学。<br/>详情请看下面我们的博客文章：</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：We&#x27;ve been preparing for years at Coinbase for a world where we may need to upgrade to post-quantum cryptography. Those system upgrades are already well underway.<br/>A sense of urgency is healthy, and I appreciate the NSA encouraging every organization to get ready.<br/>This has implications far beyond cryptocurrency. Nearly every major company depends on cryptography in critical ways.<br/>Read more at our blog post below:</span></font></small></p>
+<p>❤ 3,933 · <a href="https://x.com/brian_armstrong/status/2128328520325529823">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>比特币 $BTC 下跌 7% 🩸<br/>原因是越来越多人担心 AI 的进步可能攻破保护比特币的密码学。<br/>NSA 表示，AI 公司私下分享了一些对加密构成“重大威胁”的发现；包括苹果、谷歌、微软和 OpenAI 在内的八家大型科技公司正敦促尽快切换到抗量子加密。<br/>表示自己已获简报的 Cloudflare CEO Matthew Prince 说：<br/>“不要忽视这件事，也不要低估它。是的，我们收到了一些简报。是的，这是件大事。不，我们暂时还不能透露全部细节。”<br/>Prince 表示，应假定任何使用 RSA 或椭圆曲线密码学的东西都受到影响。后者正是比特币用于对交易进行数字签名的底层数学。<br/>目前尚未有此类攻击被公开披露。<br/>“我们并没有完蛋……在任何潜在技术被公开之前我们还有时间，但这已不再是演习。”Prince 说。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Bitcoin $BTC -7% 🩸<br/>Amid growing fears that advances in AI could break the cryptography that secures Bitcoin.<br/>The NSA says AI companies have privately shared discoveries that pose a “significant threat” to encryption, and eight major tech firms, including Apple, Google, Microsoft and OpenAI, are urging a switch to quantum-resistant encryption as soon as possible.<br/>Cloudflare CEO Matthew Prince, who says he was briefed on the developments:<br/>“Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it&#x27;s a big deal. No, we can&#x27;t give you all the details yet.”<br/>Prince says to assume anything using RSA or elliptic curve cryptography is affected. The latter is the underlying mathematics Bitcoin uses to digitally sign transactions.<br/>No such attack has been publicly disclosed yet.<br/>“We&#x27;re not doomed… We have time before any potential techniques are released, but this is no longer a drill,” Prince said.</span></font></small></p>
+<p>❤ 382 · <a href="https://x.com/wallstengine/status/2128415745357099393">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>Anduril 创始人 Palmer Luckey 表示，决定何时公布 AI 加密威胁细节的是美国政府，而不是科技公司 CEO。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：ANDURIL FOUNDER PALMER LUCKEY SAYS THE US GOVERNMENT IS THE ONE DECIDING WHEN TO REVEAL DETAILS OF THE AI ENCRYPTION THREAT, NOT TECH CEOS</span></font></small></p>
+<p>❤ 661 · <a href="https://x.com/wallstengine/status/2128427106317275553">原帖</a></p>
+<h3>Serenity (@aleabitoreddit)</h3>
+<p>NSA 建议：“立即向后量子密码学过渡，以保护国家安全系统”<br/>后量子密码（PQC）芯片和硬件将成为网络安全交易中的一大惊喜。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：The NSA advises: &quot;Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&quot;<br/>PQC Chips and Hardware are going to be a major surprise in the cybersecurity trade now.</span></font></small></p>
+<p>❤ 659 · <a href="https://x.com/aleabitoreddit/status/2128384798020534696">原帖</a></p>
+<h3>H.E. Justin Sun 👨‍🚀 🌞 (@justinsuntron)</h3>
+<p>市场对 AI 在密码学领域的最新进展反应过度了。<br/>AI 是一款出色的研究工具，但它并非让水变油的魔法。<br/>现有密码学工具箱足以确保未来三年内加密基础设施的安全。三年之后，加密行业也将负责任地应对：它将成为最快采用新密码学、完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。<br/>与此同时，AI 在密码学领域的研究成果也应以负责任的方式披露：明确说明哪些算法会受影响、影响的时间线与程度，并像对待软件漏洞那样及时发布新版本，让用户能够及时更新升级。</p>
+<p>❤ 819 · <a href="https://x.com/justinsuntron/status/2128488062288343446">原帖</a></p>
+<h3>ebfull (@ebfull)</h3>
+<p>我们是认真的；@ValarGroup 团队已经为此忙了好几周，各个 Zcash 组织也已广泛达成共识要上线这项改动。我们在快速推进。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：We&#x27;re not messing around; the team at @ValarGroup has been working on this for weeks and there is broad consensus among Zcash orgs to ship this. Moving fast.</span></font></small></p>
+<p>❤ 320 · <a href="https://x.com/ebfull/status/2128393412936421634">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>Cloudflare $NET 上涨 11%，在 NSA 警告 AI 威胁加密、大型科技公司推动后量子密码学之际，领涨网络安全板块。<br/>Lattice $LSCC：+9.8%<br/>Palo Alto $PANW：+8.6%<br/>CrowdStrike $CRWD：+7.1%<br/>$OKTA：+6.0%<br/>Fortinet $FTNT：+5.5%<br/>Tenable $TENB：+5.4%</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Cloudflare $NET +11%, leading a cybersecurity rally amid NSA warnings of AI threats to encryption and Big Tech&#x27;s push for post-quantum cryptography.<br/>Lattice $LSCC: +9.8%<br/>Palo Alto $PANW: +8.6%<br/>CrowdStrike $CRWD: +7.1%<br/>$OKTA: +6.0%<br/>Fortinet $FTNT: +5.5%<br/>Tenable $TENB: +5.4%</span></font></small></p>
+<p>❤ 330 · <a href="https://x.com/wallstengine/status/2128449046172020864">原帖</a></p>
+<h2>加密市场暴跌</h2>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>突发：在 NSA 和 CISA 因 AI 相关安全担忧敦促转向后量子加密后，比特币暴跌超过 10%，跌破 53,000 美元。<br/>ETH 跌向 1,500 美元，为 2025 年 4 月以来最低水平。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: Bitcoin collapses over -10%, falling below $53,000, after the NSA and CISA urge a shift to post-quantum encryption due to AI-related security concerns.<br/>ETH falls toward $1,500, its lowest level since April 2025.</span></font></small></p>
+<p>❤ 7,057 · <a href="https://x.com/KobeissiLetter/status/2128453161405100350">原帖</a></p>
+<h3>NoLimit (@NoLimitGains)</h3>
+<p>比特币刚刚跌到 5.6 万美元，因为大家以为 AI 攻破了加密。<br/>下面说说到底发生了什么，以及你的 BTC 是否有风险：<br/>- NSA 要求美国国家安全系统迁移到后量子加密，原因是 AI 公司在“部分”密码学中发现了弱点。它从未点名比特币。<br/>- 政府自己的联合声明说，目前不存在迫在眉睫的大范围威胁。<br/>- 本周吓到加密推特的那篇 AI 论文，讲的是针对“新的”后量子加密的一种理论攻击。它并不能攻破比特币。<br/>- 马斯克：“你的比特币是安全的（暂时）。”<br/>- 比特币开发者已经提出了量子升级方案（BIP-360）。虽然仍是草案，但相关工作几个月前就已开始。<br/>你真正应该做的：<br/>- 不要恐慌抛售。<br/>- 别再重复使用同一个比特币地址。使用新地址可以在你花费之前一直隐藏你的公钥。<br/>- 无视任何私信你链接、让你“把钱包升级为抗量子钱包”的人。那是骗局。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Bitcoin just dumped to $56K because people think AI broke encryption.<br/>Here&#x27;s what&#x27;s ACTUALLY going on, and whether your BTC is at risk:<br/>- The NSA told US national security systems to move to post-quantum encryption after AI companies found weaknesses in SOME cryptography. It never named Bitcoin.<br/>- The government&#x27;s own joint statement says there&#x27;s no immediate, widespread threat.<br/>- The AI paper that spooked crypto Twitter this week is about a theoretical attack on the NEW post-quantum encryption. It doesn&#x27;t break Bitcoin.<br/>- Musk: &quot;Ur btc is safe (for now).&quot;<br/>- Bitcoin devs already have a quantum upgrade on the table (BIP-360). Still a draft, but the work started months ago.<br/>What you should actually do:<br/>- Don&#x27;t panic sell.<br/>- Stop reusing the same Bitcoin address. A fresh address keeps your public key hidden until you spend.<br/>- Ignore ANYONE who DMs you a link to &quot;upgrade your wallet to quantum-safe.&quot; That&#x27;s a scam.</span></font></small></p>
+<p>❤ 2,733 · <a href="https://x.com/NoLimitGains/status/2128384642847756645">原帖</a></p>
+<h3>NoLimit (@NoLimitGains)</h3>
+<p>问那些因为 NSA 的 AI 加密警告而抛售 BTC 的人一个简单的问题。<br/>你们也会登录手机银行吗？<br/>因为最受尊敬的密码学家之一 Filippo Valsorda 认为，这份警告指向的是 P-256 和 X25519——也就是网站、应用和网上银行背后使用的加密。<br/>比特币根本不用这些。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Quick question for everyone dumping BTC over the NSA&#x27;s AI encryption warning.<br/>Do you also log into your banking app?<br/>Because Filippo Valsorda, one of the most respected cryptographers out there, reads that warning as pointing at P-256 and X25519. The encryption behind websites, apps and online banking.<br/>Bitcoin doesn&#x27;t even use those.</span></font></small></p>
+<p>❤ 1,954 · <a href="https://x.com/NoLimitGains/status/2128392835195900041">原帖</a></p>
+<h3>Shay Boloor (@StockSavvyShay)</h3>
+<p>比特币下跌 10%，市场开始计入 AI 进步可能攻破其安全密码学的风险。<br/>NSA 现在警告加密面临“重大威胁”，$AAPL、$GOOGL、$MSFT 和 OpenAI 正推动向抗量子加密过渡。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Bitcoin is down 10% as market begins pricing in the risk that AI advancements could break the cryptography securing it.<br/>The NSA is now warning of a “significant threat” to encryption with $AAPL, $GOOGL, $MSFT &amp; OpenAI pushing for a transition to quantum-resistant encryption.</span></font></small></p>
+<p>❤ 560 · <a href="https://x.com/StockSavvyShay/status/2128435843299991963">原帖</a></p>
+<h3>Shay Boloor (@StockSavvyShay)</h3>
+<p>比特币正式抹去了五年的涨幅。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Bitcoin has officially erased five years of gains.</span></font></small></p>
+<p>❤ 322 · <a href="https://x.com/StockSavvyShay/status/2128477073287401812">原帖</a></p>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>突发：受 AI 安全风险担忧影响，MicroStrategy（$MSTR）和 Bitmine（$BMNR）分别下跌 20% 和 12%。<br/>MicroStrategy 目前股价为 2024 年 2 月以来最低，较历史高点下跌 88%。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: MicroStrategy, $MSTR, and Bitmine, $BMNR, fall -20% and -12%, respectively, amid concerns around AI security risks.<br/>MicroStrategy is now trading at its lowest level since February 2024, down -88% from its record high. https://t.co/IfFtcAEBoh</span></font></small></p>
+<p>❤ 510 · <a href="https://x.com/KobeissiLetter/status/2128492198392221942">原帖</a></p>
+<h3>Shay Boloor (@StockSavvyShay)</h3>
+<p>由于对 AI 攻破加密的担忧加剧、加密市场走低，$HOOD 下跌超过 11%。<br/>值得注意的是，上季度加密业务仅占 Robinhood 收入的 8%，而其预测市场业务的收入已经超过加密业务。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$HOOD is down over 11% as growing fears around AI breaking crypto encryption send crypto market lower.<br/>Worth keeping in mind that crypto accounted for just 8% of Robinhood’s revenue last quarter and its prediction markets business is already generating more revenue than crypto.</span></font></small></p>
+<p>❤ 404 · <a href="https://x.com/StockSavvyShay/status/2128470613040009483">原帖</a></p>
+<h3>川沐｜Trumoo🐮 (@xiaomustock)</h3>
+<p>市场虽然因为几个ai实验室发的后量子加密破解恐慌，<br/>但应该关注量子类的股票是不是机会正当时。</p>
+<p>❤ 185 · <a href="https://x.com/xiaomustock/status/2128373512679374957">原帖</a></p>
+<h2>AI 产业、芯片与算力</h2>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>OpenAI 与 SpaceX（$SPCX）达成协议，将 OpenAI 的模型（包括整个 GPT-6 系列）引入 xAI 的 Grok Build。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：OPENAI AND SPACEX $SPCX HAVE REACHED A DEAL TO BRING OPENAI&#x27;S MODELS, INCLUDING THE ENTIRE GPT-6 FAMILY, TO XAI&#x27;S GROK BUILD</span></font></small></p>
+<p>❤ 1,137 · <a href="https://x.com/wallstengine/status/2128280685140234664">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>在 Anthropic 和 OpenAI 加大打击力度后，中国 AI 实验室转而蒸馏谷歌的 Gemini 4。谷歌 $GOOGL DeepMind 目前正在封禁可疑账户，并准备反蒸馏措施。——The Information</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：CHINESE AI LABS HAVE TURNED TO DISTILLING GOOGLE&#x27;S GEMINI 4 AFTER ANTHROPIC AND OPENAI CRACKED DOWN. $GOOGL DEEPMIND IS NOW BANNING SUSPICIOUS ACCOUNTS AND READYING ANTI-DISTILLATION MEASURES - THE INFORMATION</span></font></small></p>
+<p>❤ 622 · <a href="https://x.com/wallstengine/status/2128281116520124665">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>在 Gemini 4 Carbon 和 4 Neon 发布后，谷歌 $GOOGL 的 Gemini 赔率飙升，目前已成为 Kalshi 上“2026 年底最佳 AI 模型”的压倒性热门。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$GOOGL’S GEMINI IS NOW THE OVERWHELMING FAVORITE ON KALSHI TO BE THE BEST AI MODEL BY THE END OF 2026, WITH ODDS SURGING SINCE THE RELEASE OF GEMINI 4 CARBON &amp; 4 NEON.</span></font></small></p>
+<p>❤ 631 · <a href="https://x.com/wallstengine/status/2128319138976432213">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>据 The Information 报道，马斯克的 Terafab 告诉 $ASML，2027 至 2030 年间可能需要 100 台 EUV 光刻机，每台最高 4 亿美元。<br/>ASML 认为这些计划过于激进，并未将其大量计入自己的预测。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：ELON MUSK&#x27;S TERAFAB TOLD $ASML IT COULD NEED 100 EUV CHIPMAKING MACHINES BETWEEN 2027 &amp; 2030, AT UP TO $400 MILLION EACH <br/>ASML HASN&#x27;T FACTORED MUCH OF THAT INTO ITS PROJECTIONS, SEEING THE PLANS AS TOO AMBITIOUS<br/>- The Information</span></font></small></p>
+<p>❤ 2,384 · <a href="https://x.com/wallstengine/status/2128131749788148139">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>据 The Information 报道，特斯拉 $TSLA 因内存带宽问题取消了其下一代自动驾驶芯片 AI4.5。<br/>就在 10 天前，马斯克表示特斯拉会因为内存“超级贵”而把该芯片的内存从 32GB 削减到 24GB。马斯克此前预计该芯片在 2027 年年中左右量产。<br/>特斯拉现在必须继续生产 AI4 硬件，并在考虑将其 Optimus 芯片 AI5 和 AI6 改用于汽车。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$TSLA HAS SCRAPPED AI4.5, ITS NEXT SELF-DRIVING CHIP, AFTER MEMORY BANDWIDTH PROBLEMS, PER THE INFORMATION.<br/>IT COMES 10 DAYS AFTER ELON MUSK SAID TESLA WOULD CUT THE CHIP&#x27;S MEMORY FROM 32GB TO 24GB BECAUSE RAM WAS &quot;SUPER EXPENSIVE.&quot; MUSK HAD GUIDED FOR PRODUCTION AROUND MID-2027.<br/>TESLA MUST NOW KEEP BUILDING ITS AI4 HARDWARE &amp; IS CONSIDERING ADAPTING ITS OPTIMUS CHIPS, AI5 AND AI6, FOR CARS.</span></font></small></p>
+<p>❤ 464 · <a href="https://x.com/wallstengine/status/2128292590781149629">原帖</a></p>
+<h3>Jukan @ SEMICON JAPAN (@jukan05)</h3>
+<p>日经：受美国出口管制审查影响，英伟达芯片出货实际上已陷入停滞。<br/>黄仁勋一回国就指示供应商和制造合作伙伴立即暂停所有服务器出货，以遵守美国最新法规。<br/>据日经报道，所有订单——包括在新出口管制之前已获批准但尚未发货的订单——都必须重新走一遍英伟达的审批流程，即全球贸易合规（GTC）。<br/>知情人士表示，无论客户是科技巨头还是初创公司，英伟达 GTC 审批的等待时间通常都在八周或以上。<br/>除了订单被暂停外，等待向新出口管制所针对的东南亚国家发货的客户，目前甚至无法重新申请 GTC 审批。<br/>英伟达的供应链正承受严重的资金压力。<br/>消息人士称，供应商要求客户在订单获得英伟达批准后立即支付 100% 预付款，付款完成后才会将其列入出货等候名单。<br/>另一位消息人士指出，严重的供应链中断也给“新云”（neocloud，即通过自有硬件基础设施提供 AI 服务的公司）带来了更大的流动性风险。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Nikkei: Nvidia chip shipments have effectively ground to a halt amid U.S. export control checks.<br/>Immediately upon his return, Jensen Huang instructed suppliers and manufacturing partners to halt all server shipments with immediate effect to comply with the latest U.S. regulations.<br/>According to Nikkei, all orders—including those already approved prior to the new export controls but not yet shipped—must go through Nvidia&#x27;s approval process, known as Global Trade Compliance (GTC), all over again.<br/>People familiar with the matter said the waiting time for Nvidia&#x27;s GTC approval typically takes eight weeks or longer, regardless of whether the customer is a major tech giant or a startup.<br/>In addition to having their orders halted, customers awaiting shipments to Southeast Asian countries targeted by the new export controls cannot even reapply for GTC approval for the time being.<br/>Nvidia&#x27;s supply chain is suffering from severe financial pressure.<br/>Sources say suppliers are requiring clients to pay 100% upfront as soon as their orders receive Nvidia&#x27;s approval, placing them on the shipment waiting list only after payment is completed.<br/>Another source noted that the severe supply chain disruption is also creating greater liquidity risks for &quot;neoclouds&quot;—companies specializing in providing AI services through their own hardware infrastructure.</span></font></small></p>
+<p>❤ 344 · <a href="https://x.com/jukan05/status/2128441357211746668">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>英伟达 $NVDA CEO 黄仁勋在书面证词中表示：<br/>“我相信，英伟达从未向任何它认为正在或将会把芯片转运到中国的客户出售受限芯片。”<br/>他希望“彻查” Megaspeed 相关报道。<br/>“美国的国家安全永远第一。”</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$NVDA CEO JENSEN HUANG, IN WRITTEN TESTIMONY:<br/>&quot;IT IS MY BELIEF THAT NVIDIA HAS NOT SOLD RESTRICTED CHIPS TO ANY CUSTOMER IT BELIEVED WAS DIVERTING OR WOULD DIVERT CHIPS TO CHINA.&quot;<br/>WANTS TO “GET TO THE BOTTOM” OF MEGASPEED REPORTS <br/>&quot;AMERICA&#x27;S NATIONAL SECURITY COMES FIRST.&quot;</span></font></small></p>
+<p>❤ 348 · <a href="https://x.com/wallstengine/status/2128466854490628386">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>Anthropic 将在印度开设 AI 实验室<br/>Anthropic（$ANT）计划在 2027 年初前在印度 🇮🇳 开设一个应用 AI 实验室，由本地工程师团队直接与政府机构、国家机构和非营利组织合作，把 Claude 应用于解决现实问题。<br/>潜在项目包括改善公共服务的可及性、加强网络防御，以及用当地语言帮助医护人员、农民和教师。<br/>该计划建立在 Anthropic 与印度国家电子政务司在公民服务方面、以及与 CERT-In 在 AI 驱动网络防御方面已有合作的基础上。<br/>重点是应用 Anthropic 现有的前沿模型，而不是在印度开发新模型。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：ANTHROPIC TO OPEN AI LAB IN INDIA <br/>Anthropic $ANT plans to open an applied AI lab in India 🇮🇳 by early 2027, with a team of local engineers working directly with government agencies, national institutions and nonprofits to apply Claude to real-world problems.<br/>Potential projects include improving access to public services, strengthening cyber defenses, and helping healthcare workers, farmers and teachers in their local languages.<br/>The initiative builds on Anthropic&#x27;s existing work with India&#x27;s National e-Governance Division on citizen services and CERT-In on AI-powered cyber defense.<br/>The focus is on applying Anthropic&#x27;s existing frontier models rather than developing new models in India.</span></font></small></p>
+<p>❤ 178 · <a href="https://x.com/wallstengine/status/2128464186636169584">原帖</a></p>
+<h3>NoLimit (@NoLimitGains)</h3>
+<p>突发：银行正在亏本出售数据中心贷款。<br/>我来解释一下：<br/>银行借出了数百亿美元用于建设 AI 数据中心。原计划是把大部分债务转手给其他投资者。<br/>现在这些投资者要求打折。<br/>- 汇丰以约 85 美分兑 1 美元的价格出售了新墨西哥州一个“星际之门”数据中心贷款中约 3 亿美元的份额<br/>- 法国兴业银行表示已亏本出售部分数据中心贷款，同时还在收紧条款并拒绝一些交易<br/>- ING 挂牌出售了约 5 亿美元此类贷款<br/>- 摩根大通和三菱日联花了 6 个多月试图转手一笔与甲骨文数据中心相关的 380 亿美元贷款<br/>银行表示这些贷款没问题，这只是风险管理。<br/>但发放这些贷款的人正在花钱脱身。我正在非常密切地关注这件事。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: Banks are selling data center loans at a LOSS.<br/>Let me explain:<br/>Banks lent tens of billions to build AI data centers. The plan was to pass most of that debt on to other investors.<br/>Now those investors want a discount.<br/>- HSBC sold about $300M of a loan on a Stargate data center in New Mexico at roughly 85 cents on the dollar<br/>- Societe Generale says it sold part of its data center loans at a loss. It&#x27;s also tightening terms and turning deals down<br/>- ING put about $500M of these loans up for sale<br/>- JPMorgan and MUFG spent more than 6 months trying to move a $38 BILLION loan tied to Oracle data centers<br/>The banks say the loans are fine and this is just risk management.<br/>But the people who wrote these loans are paying to get out of them. I&#x27;m watching this VERY closely.</span></font></small></p>
+<p>❤ 2,536 · <a href="https://x.com/NoLimitGains/status/2128340550612897970">原帖</a></p>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>突发：美国 10 月数据中心建设支出同比大增 94%，年化规模达到创纪录的 1052 亿美元。<br/>这也是自 2014 年有数据以来第三大同比增幅。<br/>自 2026 年初以来，美国数据中心建设支出已激增 497 亿美元，增幅 90%。<br/>自 2022 年 11 月 ChatGPT 发布以来，这一数字增加了 913 亿美元，增幅 659%。<br/>与此同时，10 月普通办公楼建设支出同比下降 10%，至 459 亿美元，为 2015 年 12 月以来第五低水平。<br/>总体来看，美国 10 月建筑支出环比增长 1.7%，为 2022 年 5 月以来第二大单月增幅。<br/>AI 正在改变美国经济。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: US data center construction spending jumped +94% YoY in October, to a record annualized rate of $105.2 billion.<br/>This also marks the 3rd-largest YoY increase in data going back to 2014.<br/>US data center construction spending has surged +$49.7 billion, or +90%, since the start of 2026.<br/>Since the launch of ChatGPT in November 2022, this figure is up +$91.3 billion, or +659%.<br/>Meanwhile, general office construction spending fell -10% YoY in October, to $45.9 billion, the 5th-lowest level since December 2015.<br/>Overall, US construction spending rose +1.7% MoM in October, the 2nd-largest monthly increase since May 2022.<br/>AI is transforming the US economy.</span></font></small></p>
+<p>❤ 2,223 · <a href="https://x.com/KobeissiLetter/status/2128288755643482138">原帖</a></p>
+<h3>郭宇 guoyu.eth (@turingou)</h3>
+<p>人改变组织的速度不可能比 AI 原生组织更快，这基本上会是一场血腥的屠杀</p>
+<p>❤ 247 · <a href="https://x.com/turingou/status/2128390666598375675">原帖</a></p>
+<h3>Sac (@Saccc_c)</h3>
+<p>Code to video 100% 是必须关注的赛道，我称其为 Vibe Video。只要搭配合适的工具链，代码生成视频的上限远超想象<br/>下面视频中左边是原片，右边是我用代码 1:1 复刻的效果。模型全程使用的是 StepFun 推出的 Step 5，复刻的是 80 年代日本黄金期赛璐珞动画（City Pop 风格）<br/>提示词非常简单，大致是要求 Agent 自己拆解方案进行 1:1 复刻，每一轮完成后和原片对比，若没有达到原片的水准就继续迭代<br/>迭代了80轮后，就完成了视频中的效果。如果按照这个效果，现在用代码已经完全可以制作不少动漫视频了，而且效果非常顶级<br/>完成后，我问了Agent 具体实现路径，画面渲染底层使用的技术栈包括 HTML+ JavaScript + Canvas 2D<br/>值得一提的是，这个 case 只是我为了测试新模型 Step 5 的其中一个案例，一开始完全没想到能做出来，最终效果远超预期。Step 5 这次提升非常大，绝对已经稳稳跻身一线模型行列</p>
+<p>❤ 169 · <a href="https://x.com/Saccc_c/status/2128368640344924161">原帖</a></p>
+<h2>宏观、市场与财报</h2>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>突发：美国家庭股票持有量占个人可支配收入的比例升至创纪录的 309%。<br/>这一比例自 2020 年疫情以来已翻了一倍多。<br/>这意味着在此期间，家庭股市持仓的增长速度是可支配税后收入增速的两倍多。<br/>相比之下，这一数字在 2000 年互联网泡沫时期的峰值为 190%，2008 年金融危机前为 170%。<br/>1975 年至 1990 年间，这一比例从未超过 60%。<br/>家庭对股市的敞口比以往任何时候都大。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: US household equity holdings as a % of disposable personal income are now up to a record 309%.<br/>This ratio has more than doubled since the 2020 pandemic.<br/>This means household stock market holdings have grown more than twice as fast as after-tax income available for spending over this period.<br/>By comparison, this figure peaked at 190% during the 2000 Dot-Com Bubble and 170% before the 2008 Financial Crisis.<br/>Between 1975 and 1990, this ratio never exceeded 60%.<br/>Households are more exposed to the stock market than ever before.</span></font></small></p>
+<p>❤ 1,564 · <a href="https://x.com/KobeissiLetter/status/2128326972946162045">原帖</a></p>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>美国消费支出正在失去动能：<br/>10 月美国个人消费支出（PCE）年化增速为 3.5%，为 2026 年 7 月以来最低，也是今年第三低。<br/>这也是支出增速连续第二个月放缓。<br/>与此同时，10 月实际个人消费支出年化下降 0.4%，为 2026 年 1 月以来最大降幅。<br/>这远低于今年 2.9% 的平均增速。<br/>相比之下，8 月实际 PCE 年化增长 7.8%，为 2025 年 3 月以来最强。<br/>通胀正日益侵蚀美国消费者的购买力。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：US consumer spending is losing momentum:<br/>US personal consumption expenditures (PCE) rose at an annualized rate of +3.5% in October, the lowest growth rate since July 2026 and 3rd-lowest this year.<br/>This also marks the 2nd consecutive monthly deceleration in spending growth.<br/>Meanwhile, real personal consumption expenditures fell at an annualized rate of -0.4% in October, the largest decline since January 2026.<br/>This is well below this year&#x27;s average growth rate of +2.9%.<br/>By comparison, in August, real PCE grew at an annualized rate of +7.8%, its strongest reading since March 2025.<br/>Inflation is increasingly weighing on US consumer spending power.</span></font></small></p>
+<p>❤ 643 · <a href="https://x.com/KobeissiLetter/status/2128311041998127119">原帖</a></p>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>韩国经济刚刚迎来历史性里程碑：<br/>韩国 11 月出口同比激增 100%，达到创纪录的 1216 亿美元，为 1974 年 2 月以来最强同比增长。<br/>2026 年前 11 个月出口总额达到创纪录的 1.05 万亿美元，韩国成为继美国、德国和中国之后第四个达到这一里程碑的国家。<br/>这已经比 2025 年全年高出 3430 亿美元，即 48%。<br/>上月的激增再次由半导体出货带动，同比大增 265%，达到创纪录的 630 亿美元。<br/>在前所未有的 AI 需求推动下，计算机出口飙升 410%。<br/>韩国由 AI 驱动的出口热潮几乎前所未见。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：South Korea’s economy just reached a historic milestone:<br/>South Korea&#x27;s exports surged +100% YoY in November, to a record $121.6 billion, marking the strongest YoY growth since February 1974.<br/>In the first 11 months of 2026, exports totaled a record $1.05 trillion, making South Korea the 4th country to ever reach this milestone, after the US, Germany and China.<br/>This is also already $343 billion, or +48%, above the full-year 2025 figure.<br/>Last month&#x27;s surge was again led by semiconductor shipments, which jumped +265% YoY, to a record $63 billion.<br/>Computer exports soared +410%, driven by unprecedented AI demand.<br/>South Korea&#x27;s AI-driven export boom is unlike almost anything seen before.</span></font></small></p>
+<p>❤ 890 · <a href="https://x.com/KobeissiLetter/status/2128267975392211056">原帖</a></p>
+<h3>Charlie Bilello (@charliebilello)</h3>
+<p>$VIX 在过去 7 个交易日下跌 49%，是史上第二大的波动率崩跌。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：The 49% decline in the $VIX over the last 7 trading days is the 2nd biggest volatility crash in history.</span></font></small></p>
+<p>❤ 802 · <a href="https://x.com/charliebilello/status/2128270740847796344">原帖</a></p>
+<h3>PeterMallouk (@PeterMallouk)</h3>
+<p>标普 500 最近 11.6% 的回调并不反常。事实上，它比 1950 年以来年内平均最大跌幅（-13.6%）还要小。<br/>历史告诉我们，积累财富并不需要躲开回调，而是要避免在回调中做出错误决定。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：The recent 11.6% correction in the S&amp;P 500 wasn&#x27;t an aberration. It was actually smaller than the average intra-year decline since 1950 (-13.6%).<br/>History teaches us that you don&#x27;t need to avoid corrections to build wealth. You need to avoid making bad decisions during them.</span></font></small></p>
+<p>❤ 413 · <a href="https://x.com/PeterMallouk/status/2128130062490669365">原帖</a></p>
+<h3>Shay Boloor (@StockSavvyShay)</h3>
+<p>$CRM 第三季度财报<br/>• 营收 116.3 亿美元，预期 114.6 亿美元<br/>• 每股收益 4.14 美元，预期 3.45 美元<br/>• 剩余履约义务（RPO）：653 亿美元（同比 +10%）<br/>• 当期剩余履约义务（cRPO）：336 亿美元（同比 +14%）<br/>第四季度指引<br/>• 营收 122 亿美元，预期 124 亿美元<br/>• 每股收益 3.40 美元，预期 3.56 美元</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$CRM Q3 EARNINGS<br/>• Revenue $11.63B vs Est. $11.46B<br/>• EPS $4.14 vs Est. $3.45<br/>• RPO: $65.3B (+10% YoY)<br/>• cRPO: $33.6B (+14% YoY)<br/>Q4 Guidance<br/>• Revenue $12.2B vs Est. $12.4B<br/>• EPS $3.40 vs Est. $3.56</span></font></small></p>
+<p>❤ 423 · <a href="https://x.com/StockSavvyShay/status/2128235595050955077">原帖</a></p>
+<h3>Shay Boloor (@StockSavvyShay)</h3>
+<p>$SNOW 第三季度财报<br/>• 营收 17.4 亿美元，预期 16.5 亿美元<br/>• 每股收益 0.57 美元，预期 0.60 美元<br/>• 自由现金流 1.82 亿美元，预期 1.89 亿美元<br/>• 净收入留存率：129%<br/>• 剩余履约义务 96 亿美元（同比 +21%）<br/>2027 财年指引<br/>• 产品收入增长 39%，预期 36%</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$SNOW Q3 EARNINGS<br/>• Revenue $1.74B vs Est. $1.65B<br/>• EPS $0.57 vs Est. $0.60<br/>• FCF $182M vs Est. $189M<br/>• Net Revenue Retention: 129%<br/>• RPO $9.6B (+21% YoY)<br/>FY27 Guidance<br/>• Product Revenue 39% vs. Est. 36%</span></font></small></p>
+<p>❤ 245 · <a href="https://x.com/StockSavvyShay/status/2128235045731410414">原帖</a></p>
+<h3>Jukan @ SEMICON JAPAN (@jukan05)</h3>
+<p>据当地媒体报道，韩国 LG 电子正就将其电视业务出售给中国京东方进行谈判。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：SOUTH KOREA&#x27;S LG ELECTRONICS IN TALKS TO SELL ITS TV BUSINESS TO CHINA&#x27;S BOE - LOCAL MEDIA REPORTS</span></font></small></p>
+<p>❤ 400 · <a href="https://x.com/jukan05/status/2128373935133913526">原帖</a></p>
+<h3>投资TALK君 (@TJ_Research)</h3>
+<p>大空头Michael Burry其实算非常标准的老牌价值投资者。<br/>传统Long only机构（只正股做多）分为Value风格和Growth风格两种，前者标的都是保守的稳定现金流，后者的业务都处在高增速，高估值，需要想象空间。大空头属于前者，巴菲特也属于前者。<br/>然后现在的主流是Core风格，就是介于两者之间，资金机构自己不做选择，交给投资经理。<br/>每一次的大盘下跌，价值风格策略跌幅都会小很多，这不是谁谁谁才是真正的价值投资者，而是不同的风格在不同市场里的表现差别，没有好坏。</p>
+<p>❤ 197 · <a href="https://x.com/TJ_Research/status/2128300821263905256">原帖</a></p>
+<hr/><p>本期共读取时间线帖子 381 条（去重后 380 条），精选 42 条。</p>]]></content:encoded></item>
 <item><title>X 早报 · 2026-12-02（周三）</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-02.html</link><guid isPermaLink="true">https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-02.html</guid><pubDate>Wed, 02 Dec 2026 06:37:52 -0800</pubDate><description>X 早报 · 2026-12-02（周三），精选 38 条</description><content:encoded><![CDATA[<h1>X 早报 · 2026-12-02（周三）</h1>
 <h2>概览</h2>
 <p>今天时间线几乎被巴菲特逝世的消息刷屏：伯克希尔·哈撒韦宣布沃伦·巴菲特于 12 月 1 日安详离世，享年 96 岁；库克、孙宇晨、傅盛、Jim Cramer 等纷纷发文悼念，苹果官网首页也换成了致敬巴菲特的页面。大家集中回顾了他的投资业绩（1965–2025 年伯克希尔年化 19.7%，几乎是标普 500 的两倍）、经典语录，以及与他打过交道的人讲述的谦逊与善良故事。英伟达方面，黄仁勋在众议院闭门作证超过 11 小时，部分两党议员表示不满；司法部就芯片走私案向英伟达发出传票（英伟达为证人而非调查对象）；另有报道称英伟达将为 OpenAI 租用算力提供最高 1050 亿美元信用支持，腾讯、阿里、字节则将部分 2027 年英伟达芯片预算转向国产芯片。AI 基础设施上，DeepSeek 在昇腾 950DT 上的推理优化被认为大幅改善了国产算力的可行性；Marvell 称客户已转向以太网做 scale-up，并看好光互连需求。宏观上，特朗普称不再寻求与伊朗达成协议后油价升破 87.5 美元，白银单日涨 4%、黄金逼近 3700 美元；美国房价三年来首次下跌，拉里·埃里森因甲骨文股价暴跌身家缩水逾 2500 亿美元。</p>
@@ -997,171 +1168,4 @@
 <p>银座单向街来东京家里拍了一部很长的个人纪录片，目前先剪了这四集，后面拍完还会继续更新。大家可以按自己感兴趣的来看。<br/>① 郭宇的故事｜留守儿童，孤独少年，和那些地狱般的时光<br/>讲的是我在江西矿山的童年：父母去深圳打工，我由外公外婆带大；后来父亲遭遇高压触电，母亲独自撑起这个家。<br/>X：<br/>YouTube：https://t.co/89BjPhWpj5<br/>② 郭宇的故事｜失恋造就工程师；大二入职支付宝<br/>初中转到深圳之后，第一次觉得像换了一个世界。高中一次失恋后办了「图灵社」读书会，为了把讨论搬到线上开始自学写代码，后来大二拿到支付宝的 offer。<br/>X：https://t.co/clYIdrg9UA<br/>YouTube：https://t.co/CponjU1M8D<br/>③ 郭宇的故事｜在字节跳动是怎么工作的？28岁退休，为什么又回到了AI战场？<br/>又一次失恋后离开支付宝，去北京加入图虫，后来被今日头条收购，在字节跳动待了六年半，28岁选择退休。也讲了来日本的经过，以及 ChatGPT 出来之后，我作为一个「悲观的科技主义者」，为什么还是选择参与。<br/>X：https://t.co/eb5y8Vbtik<br/>YouTube：https://t.co/QjpJnIGo5l<br/>④ 郭宇的故事｜青年退休后；AI的召唤｜数字孪生与永生<br/>退休后开车走遍日本，旅行、泡温泉、做木工；后来又重新开始工作，几乎每天都在和 AI 一起做产品。这一集还谈到灵魂伴侣、数字孪生，以及人和人的关系会怎么变。<br/>X：https://t.co/dQR1hRlBJU<br/>YouTube：https://t.co/UG1f0s0oh7<br/>挑感兴趣的看就好。</p>
 <p>❤ 316 · <a href="https://x.com/turingou/status/2126274857742860379">原帖</a></p>
 <hr/><p>本期共读取时间线帖子 309 条（去重后 309 条），精选 42 条。</p>]]></content:encoded></item>
-<item><title>X 早报 · 2026-11-26（周四）</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/2026-11-26.html</link><guid isPermaLink="true">https://cyprinc.github.io/feed-txyuevt1gvme/2026-11-26.html</guid><pubDate>Thu, 26 Nov 2026 06:34:41 -0800</pubDate><description>X 早报 · 2026-11-26（周四），精选 40 条</description><content:encoded><![CDATA[<h1>X 早报 · 2026-11-26（周四）</h1>
-<h2>概览</h2>
-<p>感恩节前夕美股上演“早盘熊市、午盘反弹”：道指一度下跌 1,100 点后收红，纳指 100 从跳空低开 3% 以上反弹超 2%，标普与纳指期货隔夜继续走高；恐慌贪婪指数跌至“9”的极度恐惧区间，迈克尔·伯里平掉了剩余的纳指 100 看跌头寸，但也有人提醒这类反弹历史上多数在 10 天内再度下跌。宏观数据偏鹰：10 月核心 PCE 升至 3.3%，市场预期 12 月 9 日再加息 25 个基点；三季度实际 GDP 上修至 4.3%，M2 货币供应创 235.3 万亿美元新高；黄金较 200 日均线低 20%，为 2013 年以来最严重超卖，彭博商品指数有望连跌 6 周。SpaceX 成为当日焦点：马斯克宣布美国每个孩子将获得两股 SpaceX 股票（公司与他本人各赠一股），FCC 批准 SpaceX 部署多达 100 万颗用于太空数据中心的卫星；Anthropic（$ANT）收复 83 美元 IPO 价，散户三天买入 2.52 亿美元。AI 与芯片方面：美光、闪迪深度回撤，有人砸 1,490 万美元买入英伟达远期看涨期权；CoreWeave 筹备以 GPU 为抵押的 45 亿美元贷款；路透称智谱 GLM-5.5 与 Kimi K4 可能因美国新规和蒸馏打击而推迟；韩媒质疑三星、SK 海力士长期协议的约束力。</p>
-<h2>美股剧烈波动与宏观数据</h2>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：道琼斯工业平均指数抹去全部跌幅，当日转涨。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: The Dow Jones Industrial Average erases all losses and turns green on the day.</span></font></small></p>
-<p>❤ 4,455 · <a href="https://x.com/KobeissiLetter/status/2125649652917612803">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：道琼斯工业平均指数抹去 1,100 点的跌幅，收盘上涨。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: The Dow Jones Industrial Average erases its -1,100 point loss and closes the day positive.</span></font></small></p>
-<p>❤ 1,948 · <a href="https://x.com/KobeissiLetter/status/2125697370008555911">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：标普 500 期货当日涨幅扩大至 +0.8%，进一步脱离回调区间。<br/>纳斯达克 100 期货涨近 +1%。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: S&amp;P 500 futures extend to +0.8% on the day, rising further out of correction territory.<br/>Nasdaq 100 futures are nearly +1%.</span></font></small></p>
-<p>❤ 2,059 · <a href="https://x.com/KobeissiLetter/status/2125935808930582656">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：特朗普总统称，美国股市“大幅下跌”是因为他没有出现在美国中期选举的选票上。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: President Trump says the US stock market is “down sharply” because he wasn’t on the ballot for the US Midterm Elections.</span></font></small></p>
-<p>❤ 3,627 · <a href="https://x.com/KobeissiLetter/status/2125639719564333126">原帖</a></p>
-<h3>Serenity (@aleabitoreddit)</h3>
-<p>我们现在处于“极度恐惧”区间，读数为“9”。<br/>根据 Mandala 过去 14 年的回测，在读数低于 25 之后，标普 500 在 12 个月后的平均回报为：<br/>- 86% 的情况下为正<br/>- 平均回报 15.2%<br/>时间维度越长，前景往往越有利。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：We’re now in Extreme Fear territory at “9”.<br/>Following &lt;25 territory, the S&amp;P 500’s average returns 12 months later were:<br/>- Positive 86% of the time<br/>- 15.2% average return per Mandala backtests over the last 14 years.<br/>Outlook tends to lean more favorably on longer horizons.</span></font></small></p>
-<p>❤ 1,475 · <a href="https://x.com/aleabitoreddit/status/2125644909424357585">原帖</a></p>
-<h3>Wall St Engine (@wallstengine)</h3>
-<p>迈克尔·伯里已卖出其剩余的全部纳斯达克 100 看跌期权头寸。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：MICHAEL BURRY HAS SOLD THE REST OF HIS NASDAQ 100 PUT POSITION.</span></font></small></p>
-<p>❤ 752 · <a href="https://x.com/wallstengine/status/2125627618011849052">原帖</a></p>
-<h3>Bluekurtic (@Bluekurtic)</h3>
-<p>抱歉了多头们，但今天 $QQQ 的价格走势并不是健康上升趋势的典型表现。纳斯达克 100 在跳空低开 3% 以上后反弹超过 2%。<br/>历史上类似的情况，10 天后 QQQ 在之前 8 次中有 7 次是下跌的。而且在 10 天内的某个时点，它总会进一步下跌，中位数跌幅为 6.3%。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Sorry bulls, but the price action we saw in $QQQ today isn&#x27;t typical of a healthy uptrend. The Nasdaq 100 rallied over 2% from a 3%+ gap down.<br/>10 days out, QQQ was down in 7 of prior 8 cases. And at some point within 10 days, it always fell further by 6.3% median.</span></font></small></p>
-<p>❤ 452 · <a href="https://x.com/Bluekurtic/status/2125699274432516096">原帖</a></p>
-<h3>OddStats (@OddStats)</h3>
-<p>收盘时值得关注的一点：<br/>在 VIX 的历史上，你吃感恩节火鸡时 VIX 高于 30 的情况只出现过两次。<br/>2011 年和 2008 年。在这两次中，感恩节假期过后 VIX 都立即维持在高位。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Something to watch at the close:<br/>In the history of VIX, it has only been over 30 while you ate your Thanksgiving turkey twice.<br/>2011 and 2008. In both cases, VIX stayed elevated immediately after the Thanksgiving break.</span></font></small></p>
-<p>❤ 623 · <a href="https://x.com/OddStats/status/2125593500519735771">原帖</a></p>
-<h3>JOBhakdi (@JOBhakdi)</h3>
-<p>Dan 说得对，他经常都是对的。<br/>这轮抛售完全脱离现实。在 PEG 估值处于 30 年来最低水平、而 AI 需求正在爆发的时候抛售，并不是明智之举。<br/>这对我们来说意味着：<br/>买入那些以近期及未来一年盈利衡量目前最便宜的资产：<br/>$SPCX<br/>$MU<br/>$NVDA 如果成为民主党的攻击目标，会带有政治风险。但除此之外，它严重超卖且被低估。<br/>按所有历史指标来看，$TSLA 也是一个巨大的机会：Cybercab 终于准备好扩大到数千辆的规模，明年极有可能达到数万辆，这将使下半年的收入运行率翻倍。<br/>其他七巨头也全都便宜得离谱，增长前景非常强劲，AI 布局也很好（其中我最喜欢 $META）。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Dan is correct, as he is so often.<br/>This selloff is utterly disconnected from reality. Selling off from the lowest PEG valuations in 30 years while AI demand is exploding is not a smart move.<br/>That means for us:<br/>Buy the assets that are currently to cheapest, measured against their imminent and 1Y earnings:<br/>$SPCX<br/>$MU<br/>$NVDA has politics risk build in if it becomes a target of democrats. But other than that, vastly oversold and undervalued.<br/>$TSLA by all historic metrics is also a massive opportunity with cybercab finally getting ready to scale into the thousands, and extremely likely tens of thousands next year, leading to a doubling of income run rate in the second half.<br/>Other Mag7 across the board cheap as hell , with super robust growth outlook and AI positioning ($META is my favorite there).</span></font></small></p>
-<p>❤ 722 · <a href="https://x.com/JOBhakdi/status/2125611083612172501">原帖</a></p>
-<h3>Charlie Bilello (@charliebilello)</h3>
-<p>美联储偏好的通胀指标（核心 PCE）在 10 月升至 3.3%，为三年来最高水平。这是连续第 68 个月高于美联储 2% 的目标。12 月 9 日还将再加息 25 个基点，联邦基金利率将升至 4.00%–4.25%。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：The Fed&#x27;s preferred measure of inflation (Core PCE) moved up to 3.3% in October, its highest level in three years. This was the 68th consecutive month above the Fed&#x27;s 2% target. Another 25 bps rate hike is coming on December 9, moving the Fed Funds Rate up to 4.00-4.25%.</span></font></small></p>
-<p>❤ 510 · <a href="https://x.com/charliebilello/status/2125587042197238002">原帖</a></p>
-<h3>Charlie Bilello (@charliebilello)</h3>
-<p>美国第三季度实际 GDP 增速上修至 4.3%，为三年来最高的季度增速。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：US Real GDP was revised up to 4.3% in the 3rd quarter, the highest quarterly growth rate in three years.</span></font></small></p>
-<p>❤ 333 · <a href="https://x.com/charliebilello/status/2125592140244033985">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：美国 M2 货币供应量在 10 月激增 1,190 亿美元，达到创纪录的 23.53 万亿美元。<br/>M2 同比增速加快至 +5.9%，为 2022 年 5 月以来最高。<br/>这也是连续第 32 个月同比增长。<br/>自 2023 年 10 月以来，M2 已飙升 2.82 万亿美元，平均每月增加 780 亿美元。<br/>美国 M2 货币供应量目前比 2019 年疫情前水平高出 8.18 万亿美元。<br/>美元的购买力正处于永恒的熊市之中。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: US M2 money supply surged +$119 billion in October, to a record $23.53 trillion.<br/>YoY, M2 growth accelerated to +5.9%, its highest since May 2022.<br/>This also marks its 32nd consecutive month of YoY growth.<br/>Since October 2023, M2 has soared +$2.82 trillion, or +$78 billion per month on average.<br/>US M2 money supply is now $8.18 trillion above its 2019 pre-pandemic levels.<br/>The purchasing power of the US Dollar is in an eternal bear market.</span></font></small></p>
-<p>❤ 2,645 · <a href="https://x.com/KobeissiLetter/status/2125749523452510647">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>黄金很少像现在这样超卖：<br/>金价目前比 200 日移动平均线低 20%，为 2013 年 6 月以来最大的负偏离。<br/>这与 1 月份录得的高于 200 日均线 +45% 的偏离形成急剧反转，那是 1970 年代以来的最大值。<br/>与此同时，金价已较 1 月盘中高点下跌 37%，为 1980 年代初以来 12 个月内的最大回撤。<br/>相比之下，在 2008 年金融危机期间，金价也曾跌至 200 日均线下方 20%。<br/>不过，有记录以来最大的负偏离出现在 1981 年，为 -27%。<br/>黄金正在经历史上最严重的下跌之一。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Gold has rarely been this oversold:<br/>Gold prices are trading -20% below their 200-day moving average, their largest negative deviation since June 2013.<br/>This marks a sharp reversal from the +45% deviation above the 200-day moving average recorded in January, the largest since the 1970s.<br/>This comes as gold prices have dropped -37% from their January intraday peak, their largest drawdown within a 12-month period since the early 1980s.<br/>By comparison, during the 2008 Financial Crisis, gold prices also declined -20% below their 200-day moving average.<br/>However, the largest such negative deviation was recorded in 1981, at -27%.<br/>Gold is experiencing one of its most severe declines in history.</span></font></small></p>
-<p>❤ 3,189 · <a href="https://x.com/KobeissiLetter/status/2125686323818180737">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：彭博商品指数有望连续第 6 周下跌，为 2023 年 5 月以来最长的连跌纪录。<br/>该指数包括能源、金属和农产品领域的 25 种交易所交易期货合约。<br/>这也将是本世纪第 6 长的连跌纪录。<br/>目前彭博商品指数已较 9 月高点下跌 14%。<br/>年初至今，该指数仍上涨 15%，但已低于 9 月时 34% 的涨幅。<br/>大宗商品市场正在上演一场历史性逆转。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: The Bloomberg Commodity Index is on track for its 6th consecutive weekly decline, its longest losing streak since May 2023.<br/>This index includes 25 exchange-traded futures contracts across energy, metals, and agriculture.<br/>This would also mark its 6th longest losing streak this century.<br/>This comes as the Bloomberg Commodity Index has declined -14% from its September peak.<br/>Year-to-date, the index is still up +15%, but down from its +34% gain in September.<br/>A historic reversal is unfolding across commodity markets.</span></font></small></p>
-<p>❤ 688 · <a href="https://x.com/KobeissiLetter/status/2125633563110375867">原帖</a></p>
-<h2>SpaceX：赠股与百万卫星</h2>
-<h3>elonmusk (@elonmusk)</h3>
-<p>美国的每个孩子都将获得两股 SpaceX 股票，一股来自公司，一股来自我个人。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Every child in America will receive two SpaceX shares, one from the company and one from me personally</span></font></small></p>
-<p>❤ 375,129 · <a href="https://x.com/elonmusk/status/2125797463047258119">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：埃隆·马斯克表示，SpaceX（$SPCX）将对他向美国每个孩子捐赠 1 股的举动进行配捐。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: Elon Musk says SpaceX, $SPCX, will be matching his 1 share donation to every child in America.</span></font></small></p>
-<p>❤ 1,953 · <a href="https://x.com/KobeissiLetter/status/2125867873218470307">原帖</a></p>
-<h3>Wall St Engine (@wallstengine)</h3>
-<p>FCC 已授权 SpaceX 部署 100 万颗用于太空数据中心的卫星。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：THE FCC HAS AUTHORIZED SPACEX TO DEPLOY 1 MILLION SATELLITES FOR DATA CENTERS IN SPACE</span></font></small></p>
-<p>❤ 2,447 · <a href="https://x.com/wallstengine/status/2125633378582151229">原帖</a></p>
-<h3>TrendSpider (@TrendSpider)</h3>
-<p>SpaceX（$SPCX）刚刚出现了有史以来第一次 RSI 看涨背离。<br/>华尔街分析师的平均目标价意味着从这里还有约 100% 的上涨空间 👀</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：SpaceX $SPCX just printed its first bullish RSI divergence EVER <br/>The average Wall St. analyst is targeting a ~100% upside move from here 👀</span></font></small></p>
-<p>❤ 952 · <a href="https://x.com/TrendSpider/status/2125737547275862360">原帖</a></p>
-<h3>Shay Boloor (@StockSavvyShay)</h3>
-<p>我真心认为，在 AI 基础设施领域 $SPCX 是独一无二的，因为没有其他公司同样有能力发射自己的硬件、通过星链提供网络连接，并最终从轨道上提供算力。<br/>我今天又加仓了，因为市场把 AI 建设从时速 65 英里放缓到 40 英里，当成了完全停下来。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：I genuinely think $SPCX is an N of 1 when it comes to AI infrastructure because no other company has same ability to launch its own hardware, provide connectivity through Starlink and eventually deliver compute from orbit.<br/>I added more to my position today because market is treating the AI buildout slowing from 65 mph to 40 mph as if it&#x27;s coming to a complete stop.</span></font></small></p>
-<p>❤ 668 · <a href="https://x.com/StockSavvyShay/status/2125644569643774445">原帖</a></p>
-<h2>AI、芯片与算力</h2>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：Anthropic 股票（$ANT）抹去跌幅，当日转涨。<br/>股价目前已高于其每股 83 美元的 IPO 发行价。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: Anthropic stock, $ANT, erases losses and turns positive on the day.<br/>The stock is now trading above its $83/share IPO price.</span></font></small></p>
-<p>❤ 1,926 · <a href="https://x.com/KobeissiLetter/status/2125645220524286373">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>散户对 Anthropic 的需求正在加速：<br/>散户投资者周一买入了 1 亿美元的 Anthropic（$ANT）股票，购买额连续第 2 天增加。<br/>因此，$ANT 成为当天散户买入第二多的股票。<br/>相比之下，周四（Anthropic 上市首日）散户买入了 6,000 万美元，为 2018 年以来所有 IPO 首个交易日中第三大的散户买入额。<br/>只有 2026 年 6 月的 SpaceX（$SPCX，1.18 亿美元）和 2021 年 4 月的 Coinbase（$COIN，9,200 万美元）在各自上市首日录得更大的散户买入额。<br/>截至周一的 3 个交易日里，散户总共买入了 2.52 亿美元的 Anthropic 股票。<br/>散户正在涌入 $ANT。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Retail demand for Anthropic is accelerating:<br/>Retail investors bought +$100 million in Anthropic, $ANT, shares on Monday, marking a 2nd consecutive daily increase in purchases.<br/>As a result, $ANT was the 2nd-most purchased stock among retail investors during that session.<br/>That compares to +$60 million on Thursday, Anthropic&#x27;s IPO day, the 3rd-largest retail purchase on the first trading day of any IPO since 2018.<br/>Only SpaceX, $SPCX, in June 2026, at +$118 million, and Coinbase, $COIN, in April 2021, at +$92 million, recorded larger retail purchases on their respective IPO days.<br/>In total, retail investors purchased +$252 million in Anthropic shares over 3 trading days ending Monday.<br/>Retail is piling into $ANT.</span></font></small></p>
-<p>❤ 636 · <a href="https://x.com/KobeissiLetter/status/2125643178975936763">原帖</a></p>
-<h3>Jukan (@jukan05)</h3>
-<p>我终于明白埃隆为什么一直在抨击三星了。<br/>据报道，马斯克曾提出与三星电子签订长期芯片采购协议。会长李在镕问他：“这种条件人人都给我们开。你还能为我们做什么？”<br/>马斯克随后提出为三星的新晶圆厂提供融资担保。李在镕又问：“这种条件人人都给我们开。你还能为我们做什么？”<br/>笑死</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：I finally get why Elon’s been taking shots at Samsung.<br/>Musk reportedly offered to sign a long-term deal to buy chips from Samsung Electronics. Chairman Jay Y. Lee asked him, “We get that offer from everyone. What else can you do for us?”<br/>Musk then offered to guarantee the financing for Samsung’s new chip fab. Lee asked him again, “We get that offer from everyone. What else can you do for us?”<br/>LOL</span></font></small></p>
-<p>❤ 3,987 · <a href="https://x.com/jukan05/status/2125906535151006041">原帖</a></p>
-<h3>Jukan (@jukan05)</h3>
-<p>三星电子和 SK 海力士表示，他们的长期协议（LTA）现在比以前更具约束力，但韩国媒体报道称，账面上记录的预付款很难支撑这一说法。<br/>根据 SK 海力士 2026 年第三季度报告，合同负债（即在提前收到客户付款后交付产品的义务）在过去一年里几乎一直停留在约 5,000 亿韩元附近。公司解释说，由于交易通过保证金等多种方式进行，仅凭合同负债或预付款难以判断长期协议的情况。然而，托管、担保和抵押都是在合同被违约时只能通过既定程序收回资金的安排。如果公司真的加强了协议的约束力，那么选择这些方式而不是直接收取预付款，应当另有原因。一位会计师还指出，托管并不是常见的安排，因为公司直接收钱并加以运用至少可以赚取利息，没有理由把钱存放在第三方那里。<br/>三星电子的情况则不同。其合同负债多年来一直保持在一定区间内，今年第二季度随着与大客户签订长期协议，环比增加约 8.5 万亿韩元，达到 23.6 万亿韩元。公司表示，随着更多合同签订，预付款将进一步增长。然而在第三季度，与预付款相关的合同负债仅增加了约 5,500 亿韩元。业内认为，三星可能是以提高半导体价格上限为交换，减少了新增合同中的预付款金额。如果这种解读正确，就与公司所说的“具有充分约束力的长期协议”不相符。因为预付款越少，一旦存储芯片供需格局逆转，客户就越容易退出合同。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Samsung Electronics and SK hynix say their long term agreements (LTAs) are now more binding than before, but Korean media reported that the advance payments recorded on their books make that claim hard to support.<br/>According to SK hynix&#x27;s 2026 third quarter report, contract liabilities, which represent the obligation to deliver products after receiving payment from customers in advance, have barely moved from around KRW 500 billion over the past year. The company explained that because transactions are conducted through various methods such as deposits, it is difficult to judge long term agreements based on contract liabilities or advance payments alone. However, escrow, guarantees, and collateral are arrangements where money can only be recovered through set procedures if a contract is broken. If the company had truly strengthened the binding force of its agreements, there should be some other reason for choosing these methods over receiving advance payments directly. One accountant also noted that escrow is not a common arrangement, pointing out that a company can earn at least interest simply by receiving the money directly and putting it to work, so there is no reason to deposit it with a third party.<br/>Samsung Electronics is in a different situation. Its contract liabilities, which had stayed within a set range for several years, rose by about KRW 8.5 trillion quarter on quarter in the second quarter of this year to KRW 23.6 trillion as it signed long term agreements with large customers. The company said advance payments would grow further as additional contracts were signed. In the third quarter, however, contract liabilities related to advance payments rose by only about KRW 550 billion. The industry believes Samsung may have reduced the amount of upfront payments in the additional contracts in exchange for raising the price cap on semiconductors. If this interpretation is correct, it does not match the company&#x27;s description of &quot;sufficiently binding LTAs.&quot; This is because lower advance payments make it easier for customers to walk away from contracts if the memory supply and demand balance reverses.</span></font></small></p>
-<p>❤ 356 · <a href="https://x.com/jukan05/status/2125831326389694484">原帖</a></p>
-<h3>Jukan (@jukan05)</h3>
-<p>路透社报道称，智谱 AI 3 万亿参数的 GLM-5.5 的发布可能推迟到 2027 年第一季度或更晚，OpenAI 和 Anthropic 对模型蒸馏的打击是导致延迟的原因之一。<br/>Kimi 的开发商月之暗面内部估计，如果美国新规切断其在海外租用算力的渠道，主要模型版本之间的间隔可能从通常的六个月拉长到 12 个月或更久。Kimi K4 可能推迟到 2027 年年中。一位了解月之暗面运营的人士表示，中国国内可用的算力不足以弥补这一缺口。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Reuters reports that the launch of Zhipu AI’s 3-trillion-parameter GLM-5.5 could slip to Q1 2027 or later, with OpenAI and Anthropic’s crackdown on model distillation contributing to the delay.<br/>Moonshot AI, the company behind Kimi, estimates internally that the gap between major model releases could stretch from the usual six months to 12 months or more if new U.S. rules cut off its access to rented computing power overseas. Kimi K4 could slip to mid-2027. A person familiar with Moonshot’s operations said the computing capacity available in China wouldn’t be enough to make up the shortfall.</span></font></small></p>
-<p>❤ 475 · <a href="https://x.com/jukan05/status/2125887732035867002">原帖</a></p>
-<h3>Dylan Patel (@dylan522p)</h3>
-<p>Astra 6.2 在这么多领域都表现得这么好，真是不可思议，比如材料科学、硬件设计、RSI、芯片设计、金融、法律。<br/>同时它在软件工程方面相对于领先模型却非常差。<br/>这很有意思，也解释了为什么推特上的人讨厌它。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：It&#x27;s incredible how good Astra 6.2 is at so many domains such as material science, hardware design, RSI, chip design, finance, legal.<br/>While also being really bad at software engineering relative to the leading models.<br/>Very interesting as explains why twitter hates it.</span></font></small></p>
-<p>❤ 756 · <a href="https://x.com/dylan522p/status/2125791910543360088">原帖</a></p>
-<h3>Serenity (@aleabitoreddit)</h3>
-<p>$CRWV 的银行团正在筹备一笔 45 亿美元的贷款出售，以其 $META 合同所用的 GPU 作为抵押。<br/>初步定价讨论在 7%–7.5%，需求已与发行规模相当。<br/>看起来，尽管存在“AI 信贷压力”的担忧，市场对与超大规模云厂商挂钩的融资需求依然强劲。<br/>此前市场曾条件反射式地担心 CoreWeave 的不良债务（例如 2031 年到期债券收益率达 18%），以及无法再筹集更多资本。<br/>但看起来他们仍然能够通过与超大规模云厂商挂钩的建设实现增长。<br/>简而言之：有超大规模云厂商作为交易对手的新型云（Neocloud）增长，仍然能获得投资级资本（利好 $IREN / $NBIS 等）。<br/>更不用说像 $SPCX 这样的大公司，其 440 亿美元的 GPU 融资获得超额认购。<br/>AI 正在进入一个更看重资本选择性、而非完全没有资本的阶段。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$CRWV bankers are preparing a $4.5B loan sale, secured by GPUs for its $META contract. <br/>Initial pricing discussions are at 7%-7.5% with demand already matching offering size. <br/>It looks like appetite for hyperscaler-linked financing remains strong, despite the &quot;AI credit stress&quot; fears. <br/>There were reflexive concerns about Coreweave distressed debt (eg. 2031 bond yields at 18%) and not being able to raise more capital. <br/>But looks like they&#x27;re still able to grow through hyperscaler-linked buildouts. <br/>TLDR: Investment-grade capital remains available for Neocloud growth with hyperscaler counterparties. (good for $IREN / $NBIS / co). <br/>And obviously larger names like $SPCX with their oversubscribed $44B GPU financing. <br/>AI is moving to a phase more about capital selectivity rather than no capital at all.</span></font></small></p>
-<p>❤ 778 · <a href="https://x.com/aleabitoreddit/status/2125715518154019298">原帖</a></p>
-<h3>KIOXIAAmerica (@KIOXIAAmerica)</h3>
-<p>铠侠与英伟达合作，利用 SSD 扩展有效高带宽内存容量<br/>铠侠 SSD 与英伟达 SCADA 软件展示了将内存空间扩展到 1 PB 以上、并处理 2 万亿个向量的潜力<br/>完整新闻稿：</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Kioxia and NVIDIA Collaborate to Expand Effective High-Bandwidth Memory Capacity with SSDs<br/>Kioxia SSDs and NVIDIA SCADA Software Demonstrate Potential Memory Space Expansion Beyond 1 PB and Processing of 2 Trillion Vectors<br/>For the full release:<br/>https://t.co/ngXOFzIJrU</span></font></small></p>
-<p>❤ 703 · <a href="https://x.com/KIOXIAAmerica/status/2125789144559325536">原帖</a></p>
-<h3>Shay Boloor (@StockSavvyShay)</h3>
-<p>$MU 正接近十年来最大的回撤。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$MU is approaching its largest drawdown in a decade.</span></font></small></p>
-<p>❤ 860 · <a href="https://x.com/StockSavvyShay/status/2125627542011060483">原帖</a></p>
-<h3>TrendSpider (@TrendSpider)</h3>
-<p>闪迪 $SNDK 较历史高点下跌近 80%，正在测试 3 月份的底部 🤯</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Sandisk $SNDK is down nearly -80% from all-time highs and testing the March floor 🤯</span></font></small></p>
-<p>❤ 1,045 · <a href="https://x.com/TrendSpider/status/2125629208890167375">原帖</a></p>
-<h3>Cheddar Flow (@CheddarFlow)</h3>
-<p>有人刚刚在抛售中买入了 1,490 万美元的 $NVDA 看涨期权 👀<br/>其中 1,000 万美元以上买的是 2027 年 12 月到期、行权价 210 美元的看涨期权。股价目前为 142 美元。<br/>这是一个押注两年内上涨 47% 的赌注。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Someone just loaded $14.9M of $NVDA calls into the selloff 👀<br/>$10M+ on December 2027 $210 calls. Stock is at $142<br/>That&#x27;s a 2-year bet on +47%</span></font></small></p>
-<p>❤ 543 · <a href="https://x.com/CheddarFlow/status/2125634120403284235">原帖</a></p>
-<h3>TrendSpider (@TrendSpider)</h3>
-<p>黄仁勋重新掌舵，而英伟达 $NVDA 的估值仍处于 ChatGPT 或 Claude 问世之前以来的最低水平 🌶️<br/>这是一代人一次的机会吗？</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Jensen back at the helm and NVIDIA $NVDA is still trading at its lowest valuation since before ChatGPT or Claude ever existed 🌶️<br/>Is this a once-in-a-generation opportunity?</span></font></small></p>
-<p>❤ 341 · <a href="https://x.com/TrendSpider/status/2125816567862587755">原帖</a></p>
-<h3>Beth Kindig (@Beth_Kindig)</h3>
-<p>据 BNEF 预测，数据中心电力需求将在 2026 年至 2035 年间翻两番，达到 2,354 太瓦时，约占全球电力需求的 7%。<br/>$NVDA $AMD $AVGO</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Data center power demand is projected to quadruple from 2026 to 2035 to reach 2,354 TWh, or roughly 7% of global electricity demand, according to BNEF.<br/>$NVDA $AMD $AVGO</span></font></small></p>
-<p>❤ 450 · <a href="https://x.com/Beth_Kindig/status/2125689288717152454">原帖</a></p>
-<h3>Shay Boloor (@StockSavvyShay)</h3>
-<p>$META 和 $AMZN 正在洽谈让 Muse 直接在亚马逊购物，而就在两个月前，这家零售商还屏蔽了这个 AI 智能体。<br/>由于 25% 的 Muse 用户已经每周购物，我认为亚马逊看到了一个机会：通过在 Muse 中为赞助商品变现，把它约 780 亿美元的广告业务带入智能体电商。<br/>这类似于 $GOOGL 向 $AAPL 付费换取搜索分发，只不过这次是亚马逊收钱，让 Meta 接入它的商店。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$META and $AMZN are in talks to let Muse shop directly on Amazon just two months after the retailer blocked the AI agent.<br/>With 25% of Muse users already shopping weekly I think Amazon sees an opportunity to bring its ~$78B ads business into agentic commerce by monetizing sponsored products inside Muse.<br/>It’s similar to $GOOGL paying $AAPL for search distribution except Amazon would be getting paid to give Meta access to its store.</span></font></small></p>
-<p>❤ 896 · <a href="https://x.com/StockSavvyShay/status/2125541156817879183">原帖</a></p>
-<h2>其他看点</h2>
-<h3>NBCNews (@NBCNews)</h3>
-<p>突发：由于风暴逼近，梅西百货感恩节大游行史上首次推迟至周六举行。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: Macy’s Thanksgiving Day Parade postponed to Saturday for the first time in its history due to approaching storm.</span></font></small></p>
-<p>❤ 6,326 · <a href="https://x.com/NBCNews/status/2125694780915028287">原帖</a></p>
-<h3>NASA (@NASA)</h3>
-<p>直播：观看进步 97 号飞船在经过两天的飞行后抵达并对接 @space_station（国际空间站）。<br/>这艘无人飞船将于美东时间上午 7:11（UTC 12:11）自主对接，运送食物、燃料和补给。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：LIVE: Watch the Progress 97 spacecraft arrive and dock to the @space_station after a two-day trip.<br/>The unpiloted spacecraft will autonomously dock at 7:11am ET (1211 UTC), delivering food, fuel, and supplies.</span></font></small></p>
-<p>❤ 886 · <a href="https://x.com/NASA/status/2125915027819446402">原帖</a></p>
-<h3>NASA (@NASA)</h3>
-<p>医学还是工程？军人还是平民？我们正在寻找各种背景的人才加入我们的宇航员队伍，一同前往月球、火星乃至更远的地方。<br/>下一批宇航员的申请将在一周后截止！请在 12 月 3 日前申请：</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Medicine or engineering? Military or civilian? We&#x27;re looking for a variety of backgrounds to join our astronaut corps as we journey to the Moon, Mars, and beyond.<br/>Applications for our next class of astronauts close in one week! Apply by Dec. 3: https://t.co/CaW5MpcrAd</span></font></small></p>
-<p>❤ 2,777 · <a href="https://x.com/NASA/status/2125641758432284978">原帖</a></p>
-<h3>NASASolarSystem (@NASASolarSystem)</h3>
-<p>浓厚的大气层。<br/>河流与湖泊。<br/>绵延的沙丘。<br/>复杂的化学。<br/>这就是土卫六（泰坦），NASA 的“蜻蜓”任务正前往那里。想一起去吗？<br/>🎟️ 领取你的登机牌，把你的名字送上去：</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：The thick atmosphere.<br/>The rivers and lakes.<br/>The sweeping dunes.<br/>The complex chemistry.<br/>This is Titan, and NASA’s Dragonfly mission is headed there. Want to come?<br/>🎟️ Get your boarding pass and send your name along: https://t.co/lX0U6YAoa3</span></font></small></p>
-<p>❤ 2,435 · <a href="https://x.com/NASASolarSystem/status/2125681297859166579">原帖</a></p>
-<h3>Mark Gurman (@markgurman)</h3>
-<p>感恩节前夜快乐（据 1Password 说，他们已经调查这件事 6 天了）。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Happy Thanksgiving Eve (1Password has been investigating this for 6 days, they say).</span></font></small></p>
-<p>❤ 1,262 · <a href="https://x.com/markgurman/status/2125687624426000752">原帖</a></p>
-<h3>aave (@aave)</h3>
-<p>等候名单结束了，Aave App 现已在 iOS 和 Android 上向所有人开放。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：The waitlist is over, and Aave App is open to all on iOS and Android.</span></font></small></p>
-<p>❤ 1,060 · <a href="https://x.com/aave/status/2125626795768615030">原帖</a></p>
-<h3>投资TALK君 (@TJ_Research)</h3>
-<p>我的一天：在外出差<br/>8点半起床，看了看期货：Shit<br/>9点半到公司，看了看开盘：Shit *2<br/>10点开始接受培训，DISC（性格测试，学习怎么说服别人）<br/>下午2点看了下手机：少亏就是赚了😀<br/>收盘账户跌0.6%：我为啥感觉我赚钱了😂<br/>美国的朋友感恩节快乐！</p>
-<p>❤ 488 · <a href="https://x.com/TJ_Research/status/2125711070488666451">原帖</a></p>
-<hr/><p>本期共读取时间线帖子 376 条（去重后 376 条），精选 40 条。</p>]]></content:encoded></item>
 </channel></rss>
