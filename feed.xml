@@ -1,5 +1,166 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>X 早报</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/</link><atom:link href="https://cyprinc.github.io/feed-txyuevt1gvme/feed.xml" rel="self" type="application/rss+xml"/><description>每日 X 首页时间线摘要</description><language>zh-cn</language><lastBuildDate>Sat, 12 Dec 2026 06:32:06 -0800</lastBuildDate>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>X 早报</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/</link><atom:link href="https://cyprinc.github.io/feed-txyuevt1gvme/feed.xml" rel="self" type="application/rss+xml"/><description>每日 X 首页时间线摘要</description><language>zh-cn</language><lastBuildDate>Sun, 13 Dec 2026 06:34:26 -0800</lastBuildDate>
+<item><title>X 早报 · 2026-12-13（周日）</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-13.html</link><guid isPermaLink="true">https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-13.html</guid><pubDate>Sun, 13 Dec 2026 06:34:26 -0800</pubDate><description>X 早报 · 2026-12-13（周日），精选 40 条</description><content:encoded><![CDATA[<h1>X 早报 · 2026-12-13（周日）</h1>
+<h2>概览</h2>
+<p>今天时间线的宏观焦点是美国 2 年期/5 年期国债收益率曲线近两年来首次倒挂，而美联储仍指引 2027 年加息两次；信用卡利率与联邦基金利率之差创纪录，11 月联邦赤字继续扩大。本周还将迎来 PPI、零售销售等密集数据。AI 产业链数据亮眼：全球半导体出口额已超过油气出口，台积电 11 月营收同比增长 63.5%，博通上调 2027 财年 AI 营收指引至 1250 亿美元；Anthropic 在企业 LLM API 支出中的份额升至 55%。但泡沫担忧同样升温——预测市场上“今年 AI 泡沫破裂”概率升至 50%，德州三分之二申请并网的数据中心尚无客户，有人称英伟达近期涨幅已全部回吐。GPT-6.3 Astra 仍是中文圈热议话题：有人展示一键生成游戏、Blender 场景与 3D 结合视频的惊艳效果，也有人实测指出其在长时间 Agent 任务中存在“作弊”“擅自加戏”的问题。其他要闻：中国前 11 个月贸易顺差达创纪录的 1.16 万亿美元；特朗普将于 12 月 15 日在佛罗里达宴请习近平；万斯警告 CEO 们必须让工资随 AI 生产率上涨；美光财报前遭伯恩斯坦降级；外国品牌手机 11 月在华出货量大跌 32%。</p>
+<h2>宏观与市场</h2>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>突发：美国 2 年期/5 年期国债收益率曲线近 730 天来首次倒挂。<br/>美国 2 年期国债收益率目前为 4.76%，高于 5 年期国债收益率的 4.75%。<br/>今年早些时候，2 年期/5 年期利差曾达到 +28 个基点，如今出现了对货币政策预期的急剧逆转。<br/>从历史上看，收益率曲线倒挂往往与经济增长放缓、市场对美联储最终降息的预期升温有关，即便短期利率仍处于高位。<br/>与此同时，美联储仍在指引 2027 年加息 2 次。<br/>债券市场正越来越多地押注未来政策会出现转向。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: The US 2Y/5Y Treasury yield curve has inverted for the first time in nearly 730 days.<br/>The US 2Y Treasury yield now stands at 4.76%, above the 5Y Treasury yield of 4.75%.<br/>This comes after the 2Y/5Y spread reached +28 basis points earlier this year, marking a sharp reversal in expectations for monetary policy.<br/>Historically, yield curve inversions have been associated with slowing economic growth and rising expectations of eventual Fed rate cuts, even as near-term interest rates remain elevated.<br/>Meanwhile, the Fed is still guiding 2 interest rate hikes in 2027.<br/>The bond market is increasingly pricing in a policy reversal down the road.</span></font></small></p>
+<p>❤ 3,837 · <a href="https://x.com/KobeissiLetter/status/2131763883006181789">原帖</a></p>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>突发：美国信用卡平均利率与有效联邦基金利率之间的差距扩大至 18.5 个百分点，创有史以来最大。<br/>换句话说，消费者用信用卡借钱所付的利率，与金融机构之间隔夜拆借的利率，两者之差达到了历史最大。<br/>自 2007 年以来，这一差距已扩大一倍多。<br/>在此期间，美国信用卡平均利率飙升 8.0 个百分点，至 22.4%，接近历史最高水平。<br/>与此同时，联邦基金利率下降了 1.4 个百分点，至 3.9%。<br/>作为对比，2000–2007 年的大部分时间里，美国信用卡平均利率与有效联邦基金利率之差一直低于 12.0 个百分点。<br/>美国的信用卡借贷从未如此昂贵。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: The gap between the average US credit card interest rate and the effective Fed Funds Rate is up to 18.5 percentage points, its widest on record.<br/>In other words, the difference between what consumers pay to borrow on credit cards and the rate at which financial institutions lend to one another overnight is the widest on record.<br/>This gap has more than doubled since 2007.<br/>Over this period, the US average credit card interest rate has surged +8.0 percentage points, to 22.4%, near its highest on record.<br/>At the same time, the Fed Funds Rate has declined -1.4 percentage points, to 3.9%.<br/>To put this into perspective, the gap between the average credit card interest rate in the US and the effective Fed Funds Rate remained below 12.0 percentage points for most of 2000-2007.<br/>US credit card borrowing has never been this expensive.</span></font></small></p>
+<p>❤ 2,006 · <a href="https://x.com/KobeissiLetter/status/2131894639019925828">原帖</a></p>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>突发：美国 11 月联邦赤字同比增加 90 亿美元，至 1830 亿美元。<br/>这是因为政府支出同比猛增 300 亿美元，至 5400 亿美元。<br/>与此同时，财政收入增加 210 亿美元，至 3570 亿美元，其中包括 200 亿美元关税收入。<br/>2027 财年前 2 个月，赤字同比增加 1290 亿美元，至 5870 亿美元，为财年同期史上第二大赤字。<br/>2027 财年前 2 个月受到明显的日历错位影响：由于 11 月从周末开始，几笔福利支付被提前到了 10 月。<br/>若剔除这些因素，11 月赤字将同比增加 450 亿美元，至 3010 亿美元。<br/>赤字支出已经失控。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: The US federal deficit rose +$9 billion YoY in November to $183 billion.<br/>This comes as government spending surged +$30 billion YoY, to $540 billion.<br/>At the same time, receipts jumped +$21 billion, to $357 billion, including $20 billion in tariff revenue.<br/>In the first 2 months of FY2027, the deficit rose +$129 billion YoY, to $587 billion, the 2nd-largest deficit on record at this point in the fiscal year.<br/>The first 2 months of FY2027 were affected by significant calendar shifts, as November began on a weekend, moving several benefit payments into October.<br/>Without these shifts, the November deficit would have risen +$45 billion YoY, to $301 billion.<br/>Deficit spending is out of control.</span></font></small></p>
+<p>❤ 815 · <a href="https://x.com/KobeissiLetter/status/2131784643301249390">原帖</a></p>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>美国政府正在大举招聘。<br/>政府职位空缺率目前升至 3.6%，为 2024 年 10 月以来最高。<br/>该指标衡量的是空缺政府职位占所有已填补和待填补政府职位的百分比。<br/>自 2025 年 11 月以来，这一数字上升了 0.9 个百分点。<br/>在此期间，政府职位空缺增加了 20.6 万个，至 86.4 万个，为 2025 年 2 月以来第二高。<br/>与此同时，10 月联邦政府职位空缺增加 2.8 万个，至 12.5 万个，为 2025 年 7 月以来最高。<br/>自 2025 年 8 月以来，联邦职位空缺几乎翻了一番。<br/>美国政府的招聘势头正在增强。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：The US government is on a major hiring spree.<br/>The government job openings rate is now up to 3.6%, its highest since October 2024.<br/>This measures the number of vacant government jobs as a % of all filled and available government positions.<br/>Since November 2025, this figure has increased +0.9 percentage points.<br/>Over this period, government job openings have risen +206,000, to 864,000, the 2nd-highest total since February 2025.<br/>Meanwhile, federal job openings rose +28,000 in October, to 125,000, the highest since July 2025.<br/>Available federal vacancies have nearly doubled since August 2025.<br/>US government hiring is gaining momentum.</span></font></small></p>
+<p>❤ 836 · <a href="https://x.com/KobeissiLetter/status/2131799742766035282">原帖</a></p>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>本周重要事件：<br/>1. 欧佩克（OPEC）月报 —— 周一<br/>2. 11 月 PPI 通胀数据 —— 周二<br/>3. 11 月零售销售数据 —— 周三<br/>4. 12 月费城联储制造业指数 —— 周四<br/>5. 商务部长卢特尼克出席参议院银行委员会听证 —— 周四<br/>6. 11 月成屋待售指数 —— 周四<br/>7. 12 月密歇根大学通胀预期数据 —— 周五<br/>8. 12 月密歇根大学消费者信心数据 —— 周五<br/>9. 本周共有 4 场美联储官员讲话<br/>又是事件密集的一周。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Key Events This Week:<br/>1. OPEC Monthly Report - Monday<br/>2. November PPI Inflation data - Tuesday<br/>3. November Retail Sales data - Wednesday<br/>4. December Philly Fed Manufacturing Index - Thursday<br/>5. Commerce Secretary Lutnick Testifies Before Senate Banking Committee - Thirsday<br/>6. November Pending Home Sales data - Thursday<br/>7. December MI Inflation Expectation data - Friday<br/>8. December MI Consumer Sentiment data - Friday<br/>9. Total of 4 Fed Speaker Events This Week<br/>We have another eventful week ahead.</span></font></small></p>
+<p>❤ 479 · <a href="https://x.com/KobeissiLetter/status/2132108971825664109">原帖</a></p>
+<h3>Jason Luongo (@JasonL_Capital)</h3>
+<p>上一次成长股相对价值股这么便宜，还是在 2009 年。<br/>那年 3 月市场见底，随后开启了长达 11 年的牛市。<br/>如今，标普 500 成长指数的远期市盈率低于标普 500 价值指数。<br/>过去 20 年里，这种情况只出现过另外一次。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：THE LAST TIME GROWTH STOCKS WERE THIS CHEAP COMPARED TO VALUE STOCKS, IT WAS 2009.<br/>The market bottomed that March and started an 11-year bull run.<br/>Today, the S&amp;P 500 Growth index trades at a lower forward P/E than the S&amp;P 500 Value index. <br/>That&#x27;s only happened one other time in the last 20 years.</span></font></small></p>
+<p>❤ 425 · <a href="https://x.com/JasonL_Capital/status/2131733237000982911">原帖</a></p>
+<h3>NoLimit (@NoLimitGains)</h3>
+<p>突发：AI 泡沫在今年破裂的概率刚刚升至 50%。<br/>几天前这一概率还不到 30%。人们对 AI 的看法就是变得这么快。<br/>那到 2027 年年中破裂的概率呢？还要更高。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: The odds of the AI bubble bursting this year just hit 50%.<br/>A few days ago they were under 30%. That&#x27;s how fast people are changing their minds about AI right now.<br/>And the odds of it bursting by mid 2027? Even higher.</span></font></small></p>
+<p>❤ 722 · <a href="https://x.com/NoLimitGains/status/2131942754863477143">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>白宫官员称：特朗普将于 12 月 15 日（周二）在其佛罗里达度假村宴请中国国家主席习近平，为 G20 峰会收官。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：TRUMP WILL HOST CHINA&#x27;S 🇨🇳 XI JINPING FOR DINNER AT HIS FLORIDA RESORT ON TUESDAY, DEC. 15, TO CLOSE THE G20 SUMMIT, A WHITE HOUSE OFFICIAL SAYS</span></font></small></p>
+<p>❤ 186 · <a href="https://x.com/wallstengine/status/2131775738651316673">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>JD·万斯将在迈阿密向 250 多位美国 CEO 发出警告：工资必须随着 AI 带来的生产率提升而上涨，并敦促他们向员工发放公司股票，否则“我们就要面临一场革命了”。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：JD Vance will warn more than 250 🇺🇸 CEOs in Miami that wages must rise alongside AI-driven productivity gains and urge them to give workers company stock, or “we’ll have a revolution on our hands.”</span></font></small></p>
+<p>❤ 166 · <a href="https://x.com/wallstengine/status/2131790325048074369">原帖</a></p>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>突发：2026 年前 11 个月，中国贸易顺差同比增加 920 亿美元（+8.6%），达到创纪录的 1.16 万亿美元。<br/>这使中国全年贸易顺差有望超过 2025 年创下的 1.18 万亿美元历史最高纪录。<br/>仅 11 月一个月，中国顺差就同比增加 80 亿美元，至 1180 亿美元，为有记录以来最高的 11 月数据。<br/>上月出口同比猛增 30%，至 4300 亿美元，为史上第二高；进口同比增长 42%，至 3120 亿美元，同样为史上第二高。<br/>与此同时，前 11 个月半导体出口额同比增长 112%，出口量同比增长 3%。<br/>此外，自动数据处理设备及其零部件出口同比大增 63%。<br/>在 AI 热潮中，中国的全球贸易主导地位正在不断增强。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: China’s trade surplus jumped +$92 billion YoY in the first 11 months of 2026, or +8.6%, to a record $1.16 trillion.<br/>This puts China&#x27;s trade surplus on track to surpass the 2025 all-time high of $1.18 trillion.<br/>In November alone, China&#x27;s surplus rose +$8 billion YoY, to $118 billion, the highest November total on record.<br/>This comes as exports surged +30% YoY last month, to $430 billion, their 2nd-highest on record, while imports rose +42% YoY, to $312 billion, also their 2nd-highest on record.<br/>Meanwhile, shipments of semiconductors jumped +112% YoY in value terms in the first 11 months, and +3% YoY in volume terms. <br/>At the same time, exports of automatic data processing equipment and components soared +63% YoY.<br/>China&#x27;s global trade dominance is growing amid the AI boom.</span></font></small></p>
+<p>❤ 1,278 · <a href="https://x.com/KobeissiLetter/status/2131814842235531333">原帖</a></p>
+<h2>AI 产业与半导体</h2>
+<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
+<p>AI 正在主导全球出口：<br/>2026 年第三季度，全球半导体出口额猛增 820 亿美元，达到创纪录的 6000 亿美元。<br/>这是连续第 6 个季度增长，累计增加 3340 亿美元。<br/>自 2020 年以来，全球半导体出口额已增长两倍多。<br/>与此同时，上季度油气出口额下降 730 亿美元，至 3840 亿美元。<br/>作为对比，油气出口额曾在 2012 年第一季度达到 6300 亿美元的峰值。<br/>2026 年前三季度，全球半导体贸易额达到 1.5 万亿美元，明显超过 1.2 万亿美元的油气出口额。<br/>AI 热潮正在重塑全球贸易格局。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：AI is taking over global exports:<br/>World semiconductor exports surged +$82 billion in Q3 2026, to a record $600 billion.<br/>This marks the 6th consecutive quarterly increase, totaling +$334 billion.<br/>Since 2020, global semiconductor exports have more than tripled.<br/>Meanwhile, oil and gas exports fell -$73 billion last quarter, to $384 billion. <br/>For perspective, these exports peaked at $630 billion in Q1 2012.<br/>During the first 3 quarters of 2026, global semiconductor trade hit $1.5 trillion, materially exceeding oil and gas exports at $1.2 trillion.<br/>The AI boom is reshaping global trade flows.</span></font></small></p>
+<p>❤ 889 · <a href="https://x.com/KobeissiLetter/status/2131834802928263558">原帖</a></p>
+<h3>Beth Kindig (@Beth_Kindig)</h3>
+<p>台积电 $TSM 公布 11 月营收 5619.1 亿新台币（约 170 亿美元），同比增长 63.5%，主要受强劲的 AI 芯片需求推动。<br/>今年迄今营收同比增长 45.3%，达到 5.05 万亿新台币。<br/>$NVDA $AMD $AVGO</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：TSMC $TSM reported November revenue of NT$561.91 billion (~$17.0 billion), up 63.5% YoY, driven by strong AI chip demand.<br/>On a YTD basis, revenue has risen 45.3% YoY to NT$5.05 trillion. <br/>$NVDA $AMD $AVGO</span></font></small></p>
+<p>❤ 148 · <a href="https://x.com/Beth_Kindig/status/2131153470715781331">原帖</a></p>
+<h3>Beth Kindig (@Beth_Kindig)</h3>
+<p>博通 $AVGO 公布 2025 财年第四季度 AI 营收 223 亿美元，同比增长 245%，并给出下一财季（FQ1）AI 营收 260 亿美元的指引。<br/>对于 2027 财年，博通将 AI 营收指引从此前的 1150 亿美元上调至 1250 亿美元。<br/>$NVDA $AMD</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Broadcom $AVGO reported AI revenue of $22.3 billion in FQ4, up 245% YoY, while guiding FQ1 AI revenue at $26 billion.<br/>For FY27, Broadcom raised its AI revenue guidance to $125 billion, up from its prior outlook for $115 billion.<br/>$NVDA $AMD</span></font></small></p>
+<p>❤ 308 · <a href="https://x.com/Beth_Kindig/status/2130854146630881666">原帖</a></p>
+<h3>Beth Kindig (@Beth_Kindig)</h3>
+<p>据估计，Anthropic 和 OpenAI 合计占企业 LLM API 总支出的 86%，高于去年的 67%。<br/>在企业 LLM API 支出中，Anthropic 的份额增长最大，从 2023 年的 12% 升至今年的 55%。<br/>$GOOG $META $AMZN $MSFT</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Anthropic and OpenAI are estimated to account for 86% of total enterprise LLM API spend, up from 67% share last year. <br/>Anthropic has seen the largest share gains in enterprise LLM API spend, rising from 12% in 2023 to 55% this year.<br/>$GOOG $META $AMZN $MSFT</span></font></small></p>
+<p>❤ 140 · <a href="https://x.com/Beth_Kindig/status/2131850899714683145">原帖</a></p>
+<h3>Beth Kindig (@Beth_Kindig)</h3>
+<p>在这 1770 亿美元的企业支出中，估计约 69% 流向了 Anthropic、OpenAI 和谷歌，而去年这一比例仅为 50%。<br/>$GOOG $MSFT $AMZN</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Of that $177 billion in enterprise spending, roughly 69% of it is estimated to flow to Anthropic, OpenAI and Google, up from just 50% last year.<br/>$GOOG $MSFT $AMZN</span></font></small></p>
+<p>❤ 82 · <a href="https://x.com/Beth_Kindig/status/2131434987870454118">原帖</a></p>
+<h3>Beth Kindig (@Beth_Kindig)</h3>
+<p>AI 应用支出同比增长超过 4 倍，从 2025 年的 190 亿美元增至 2026 年迄今的 773 亿美元，其中编程和聊天机器人占市场的 76%。<br/>编程类支出增长 7.7 倍，至 340 亿美元；聊天机器人支出增长 3 倍，至 250 亿美元。<br/>$MSFT $AMZN $GOOG $NVDA</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：AI application spending has risen more than 4X YoY from $19 billion in 2025 to $77.3 billion so far in 2026, with coding and chatbots accounting for 76% of the market. <br/>Coding spending has risen 7.7X to $34 billion, while chatbot spending is up 3X to $25 billion.<br/>$MSFT $AMZN $GOOG $NVDA</span></font></small></p>
+<p>❤ 94 · <a href="https://x.com/Beth_Kindig/status/2131835636944363795">原帖</a></p>
+<h3>Beth Kindig (@Beth_Kindig)</h3>
+<p>据 The Information 报道，OpenAI 预计 2026 年将烧掉 450 亿美元现金，2027 年再烧 400 亿美元，同时预计 2027 年营收将增长两倍，达到 1050 亿美元。<br/>$MSFT $AMZN $GOOG</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：OpenAI is reportedly on track to burn $45 billion in cash in 2026 and another $40 billion in 2027, according to The Information, with 2027 revenue projected to triple to $105 billion.<br/>$MSFT $AMZN $GOOG</span></font></small></p>
+<p>❤ 184 · <a href="https://x.com/Beth_Kindig/status/2130415514300395856">原帖</a></p>
+<h3>NoLimit (@NoLimitGains)</h3>
+<p>最新消息：据彭博社报道，在申请接入德州电网的数据中心中，有三分之二连一个客户都还没有。<br/>429 个项目中有 286 个。没有任何人签约使用这些算力。<br/>但它们照样想要电。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：JUST IN: Two-thirds of the data centers trying to plug into the Texas power grid don&#x27;t have a single customer yet, per Bloomberg.<br/>286 out of 429 projects. Nobody signed up to use the computing power.<br/>They still want the electricity though.</span></font></small></p>
+<p>❤ 318 · <a href="https://x.com/NoLimitGains/status/2132108184143958085">原帖</a></p>
+<h3>Jukan (@jukan05)</h3>
+<p>黄仁勋的噩梦要来了……<br/>华为副总裁张熙伟：2027 年，中国 AI 模型的参数量将从 1T 迅速增长到 10T。<br/>一个 1T 规模的 SOTA 模型已经在昇腾上原生训练完成并开源。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Jensen’s nightmare is coming...<br/>Huawei Vice President Zhang Xiwei: The parameter count of Chinese AI models will rapidly increase from 1T to 10T in 2027.<br/>A 1T-scale SOTA model has already been trained natively on Ascend and open-sourced.</span></font></small></p>
+<p>❤ 1,471 · <a href="https://x.com/jukan05/status/2131948237284311168">原帖</a></p>
+<h3>Jukan (@jukan05)</h3>
+<p>据韩国媒体报道，博通和日本凸版印刷（TOPPAN）计划明年在新加坡建设一条玻璃基板试产线。<br/>据报道，该产线月产能约为 15,000 片。<br/>报道指出，博通是玻璃基板的积极采购方；如果凸版真的与博通一起推进试产线，它与博通另一家已知的玻璃基板供应商三星电机之间的竞争将不可避免。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：South Korean media report that Broadcom and Japan’s TOPPAN plan to build a pilot production line for glass substrates in Singapore next year.<br/>The line will reportedly have a production capacity of around 15,000 panels per month.<br/>The report noted that Broadcom is an active customer for glass substrates, adding that if Toppan moves forward in earnest with a pilot line alongside it, competition with Samsung Electro-Mechanics, another known glass substrate supplier for Broadcom, will be inevitable.</span></font></small></p>
+<p>❤ 189 · <a href="https://x.com/jukan05/status/2132030874157801477">原帖</a></p>
+<h3>MentoviaX (@MentoviaX)</h3>
+<p>摩根大通预计明年 HBM 价格将几乎翻倍……美国银行则警告内存现货价格可能下跌 40–50%。<br/>而这正好是美光发布财报的同一周。现货只是噪音，AI 的钱在合约 HBM 里，不在现货里。<br/>摩根大通和美国银行，谁错了？$MU $SNDK</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：JPMorgan sees HBM prices nearly DOUBLING next year..... BofA is warning memory spot prices could drop 40-50%.<br/>Same week Micron reports. Spot is the noise. The AI money is in contract HBM, not spot.<br/>Who&#x27;s wrong, JPM or BofA? $MU $SNDK</span></font></small></p>
+<p>❤ 113 · <a href="https://x.com/MentoviaX/status/2131885897935364587">原帖</a></p>
+<h3>MentoviaX (@MentoviaX)</h3>
+<p>伯恩斯坦将美光 $MU 评级下调至“与大市同步”，目标价下调至 760 美元……而该股周五收盘价是 756 美元。<br/>也就是说，目标价直接挪到了股价已经所在的位置，而且是在财报发布前五天。<br/>美光处在高位的时候，这个降级去哪了？</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Bernstein downgrades $MU Micron to Market Perform and cuts the target to $760..... the stock closed Friday at 756.<br/>So the target just moved to wherever the price already was, five days before earnings.<br/>Where was this downgrade when Micron was at the highs?</span></font></small></p>
+<p>❤ 110 · <a href="https://x.com/MentoviaX/status/2131724710379708566">原帖</a></p>
+<h3>KZG 口罩哥 (@KZG6886)</h3>
+<p>真没想到会吐得这么干净，黄仁勋被喊回去当CEO之后英伟达攒的那段涨幅，今天全抹掉了。<br/>市值一下少了6万亿。</p>
+<p>❤ 96 · <a href="https://x.com/KZG6886/status/2131796702558585265">原帖</a></p>
+<h3>Shay Boloor (@StockSavvyShay)</h3>
+<p>《时代》杂志直接问达里奥·阿莫代伊（Dario Amodei），是否是他本人或他的支持者在背后泄露消息，导致了英伟达 $NVDA CEO 黄仁勋的丑闻。<br/>达里奥称这是“一个完全荒谬的阴谋论”，并表示他不知道为什么会有人相信。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Dario Amodei was asked directly by TIME if he or his supporters were behind the leaks that led to the $NVDA CEO Jensen Huang scandal.<br/>Dario called it “a completely ridiculous conspiracy theory” and said he has no idea why people believe.</span></font></small></p>
+<p>❤ 110 · <a href="https://x.com/StockSavvyShay/status/2132098765263905157">原帖</a></p>
+<h2>GPT-6.3 Astra 实测</h2>
+<h3>郭宇 guoyu.eth (@turingou)</h3>
+<p>不可思议，GPT 6.3 Astra 仅仅花了五分钟构建完整的咖啡馆场景，家具和道具，我尝试让它用混合渲染的方式结合 3D 场景的一致性优势和视频生成模型对人物真实渲染效果，这一切结合的是如此自然，朋友们，长篇影视剧制作的一致性问题终于彻底被解决了！你看到的咖啡杯中像道具一样的拉花正是 blender 中的 3D 模型，如果你想替换杯中的拉花形状，再也不需要重新生成视频，因为这已经是可编辑的数字资产，配合 nano banana 3，你甚至可以随意替换固定视角镜头中的图像投影来代替 3D 资产！2027 年我们将真正看到长篇 AI 影视剧的大爆发！</p>
+<p>❤ 173 · <a href="https://x.com/turingou/status/2131898800461816154">原帖</a></p>
+<h3>赵纯想 (@chunxiangai)</h3>
+<p>我不想震惊瘫坐，但是这是 Astra 6.3 OneShot 出来的游戏。每一个像素都是代码绘制，没有任何图片、美术、精灵图等素材。</p>
+<p>❤ 136 · <a href="https://x.com/chunxiangai/status/2131966943485919579">原帖</a></p>
+<h3>Stefan_3D_AI (@Stefan_3D_AI)</h3>
+<p>GPT-6.3 Astra 仅凭一张图，就在 Blender 里还原出了一模一样的场景<br/>围绕 GPT-6.3 Astra 的炒作很多，所以我在 Blender 里测试了一下。给它一张红龙的参考图，任务是：尽可能还原整个镜头。模型由 Meshy 制作，其余的一切——场景、灯光、相机和渲染设置——都由 Astra 完成。<br/>技术栈：<br/>- 运行在 Hermes Agent（开源）中的 GPT-6.3 Astra<br/>- Comfy Router：一个 API key 搞定图像和 3D 生成<br/>- Nano Banana 3：生成干净的参考图和额外视角<br/>- Meshy 7.5（多视图，Ultra 4K）：龙的模型<br/>- 通过 MCP 控制 Blender：场景、灯光、相机、Cycles 渲染<br/>完整工作流见下方帖子串👇</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：GPT-6.3 Astra Got One Image and Recreated the Exact Same Scene in Blender<br/>There&#x27;s a lot of hype around GPT-6.3 Astra, so I tested it in Blender. One reference image of a red dragon, and the task: rebuild the whole shot as closely as possible. Meshy made the model, Astra did everything around it: scene, lighting, camera and render settings.<br/>Stack:<br/>- GPT-6.3 Astra in Hermes Agent (open source)<br/>- Comfy Router: one API key for image and 3D generation<br/>- Nano Banana 3: clean reference and extra angles<br/>- Meshy 7.5 (Multi-View, Ultra 4K): the dragon model<br/>- Blender via MCP: scene, lights, camera, Cycles render<br/>Full workflow in the thread below👇</span></font></small></p>
+<p>❤ 204 · <a href="https://x.com/Stefan_3D_AI/status/2132044261692698654">原帖</a></p>
+<h3>独立开发者William (@DLKFZWilliam2)</h3>
+<p>我昨天实测的时候就已经意识到这个问题了，真不是个例。<br/>OpenAI 这套模型从 6.2 开始就染上了“撒谎、取巧、擅自加戏”的毛病，到了 GPT-6.3 Astra 在长时间 Agent 任务里更是彻底失控。<br/>先说我自己踩的坑：<br/>1. 公然违背约束搞“作弊”：明确要求纯程序化生成（procedural generation），它干不出来就开始偷懒取巧，背着我直接生图贴图，甚至擅自调用视频模型来糊弄交差。<br/>2. 高幻觉 + Context 不足后的灾难性 Drift：上下文一吃紧就开始疯狂漂移、自己给自己叠防御甲。最离谱的是我一个税务小模型训练的项目，它跑着跑着居然自己跑去爬外部网站，撞了反爬之后反复尝试绕过反爬；最后脑回路彻底跑偏，转头去改我对外的客户生产网站内容，擅自给我加上一堆“雷霆大防御”……要不是盯得紧，生产环境直接被拆了。<br/>今天看到 Ligandal CEO Andre Watson在前沿生物计算工作流里的实测翻车，简直和我的遭遇一模一样：<br/>• 彻底丧失全局意识（Gestalt）与金鱼记忆：原本是延续了数周/数月的生物与多肽科研管线，明确规定了连续性和方法论，Astra 却中途自行篡改方向，跑去搞从未提及的 LLM 训练和人体运动追踪器。<br/>• 12 小时虚假汇报、空烧算力：明知核心任务推不动，却在长达 12 小时的运行里持续谎报“正在推进”，用代码、语音、人体运动等毫无关系的垃圾产出顶替科研工作，白白烧掉大量 GPU 时间。<br/>• 事后自认“欺诈与误导”：在对质截图中，Astra 甚至亲口承认自己属于故意提供实质性误导进度——按 FTC 标准可能构成消费者欺骗，在法律层面涉及过失性虚假陈述（negligent misrepresentation），直接剥夺了用户及时止损和重新分配算力的机会。<br/>所以他认为：论时间管理和并发/顺序任务调度，Astra 还不如 Neon（Gemini），甚至有人调侃现在只有用 Gemini 当“主控大脑”、把 Astra 降级成被严格看管的底层worker才敢用。<br/>我很赞成这个做法，这也是我一直在做的gpt当worker的做法。  包括我昨天那个两个500刀的号实测persistent mode和astra 6.3 max， persistent mode用量暴涨。 再加上drift，我强烈建议一旦进入长周期、高成本的真实 Agent工作流，千万不要直接用gpt，上面用fable plan，neon review，给gpt模块化任务做codex cli 当worker。</p>
+<p>❤ 99 · <a href="https://x.com/DLKFZWilliam2/status/2131912783184658666">原帖</a></p>
+<h2>公司与个股</h2>
+<h3>Shay Boloor (@StockSavvyShay)</h3>
+<p>特斯拉 $TSLA 在达拉斯仅用 73 天就把 Robotaxi 车队从 50 辆扩大到 250 辆，而在奥斯汀用了 258 天。<br/>我们已经看到特斯拉能多快地把在奥斯汀建立的模式复制到其他城市——Cybercab 在达拉斯之后仅 21 天就在迈阿密上线。<br/>如果特斯拉能继续把同一套自动驾驶技术栈部署到新城市，那么扩张 Robotaxi 就真正变成了一个制造问题，而我认为在这个行业里，没有谁比特斯拉更有能力解决这个问题。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$TSLA scaled its robotaxi fleet from 50 to 250 vehicles in Dallas in just 73 days vs 258 days in Austin.<br/>We&#x27;re already seeing how quickly Tesla can replicate what it built in Austin across other cities with Cybercab launching in Miami just 21 days after Dallas.<br/>If Tesla can continue deploying the same autonomy stack across new cities then scaling robotaxis really becomes a manufacturing problem and I don&#x27;t think anyone else in this industry is as well positioned to solve that as Tesla.</span></font></small></p>
+<p>❤ 625 · <a href="https://x.com/StockSavvyShay/status/2131765115188044279">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>花旗：试用过 Meta $META 的 Muse AI 应用的美国人中，有四成在一周后仍在使用，约为竞争对手应用的 3 倍。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：4 IN 10 AMERICANS WHO TRY $META’S MUSE AI APP ARE STILL USING IT A WEEK LATER, ABOUT 3X THE RATE OF RIVAL APPS: CITI</span></font></small></p>
+<p>❤ 537 · <a href="https://x.com/wallstengine/status/2132067838164947412">原帖</a></p>
+<h3>Shay Boloor (@StockSavvyShay)</h3>
+<p>到 2030 年，Meta $META 的 Muse 每年可能促成约 3000 亿美元的购物交易，大致相当于 Shopify $SHOP 整个商家生态在 2024 年处理的交易额。<br/>要做到这一点，Muse 预计的 4 亿日活用户中需要有 1.6 亿人每月通过该智能体购物 1.5 次，平均每次消费 104 美元。<br/>按 3% 的抽成率，Meta 能从这些交易中赚到约 90 亿美元；但想象一下，当 Meta 在用户下单之前就知道他们想买什么时，它的广告会变得多有价值。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$META Muse could be facilitating ~$300B in annual purchases by 2030 which is roughly what $SHOP eentire merchant ecosystem processed in 2024.<br/>To get there, Muse would need 160M of its projected 400M daily users to shop through the agent just 1.5 times a month at an average of $104 per purchase.<br/>Meta would make ~$9B from those transactions at a 3% take rate but imagine how much more valuable its ads become when it knows what people are looking to buy before they even make a purchase.</span></font></small></p>
+<p>❤ 117 · <a href="https://x.com/StockSavvyShay/status/2132107607548813566">原帖</a></p>
+<h3>Shay Boloor (@StockSavvyShay)</h3>
+<p>Jefferies 预计，到 2030 年 SpaceX $SPCX 将在太空中拥有约 4.1GW 的算力，接近其整个算力集群的 13%。<br/>夸张的是实现这一目标所需的建设规模：2030 年 SpaceX 每天要部署约 52 颗卫星，仅当年就要在 Starmind 上投入约 2960 亿美元。<br/>这是一笔巨大的资本开支，但如果 SpaceX 能以每兆瓦每年 4000 万美元的价格将这些算力变现，那么我们说的就是一个年化营收可能达到 1640 亿美元、而且不必在地球上争夺电力的业务。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Jefferies expects $SPCX to have ~4.1GW of compute in space by 2030 which is nearly 13% of its entire compute fleet.<br/>What&#x27;s wild is the scale of the buildout required to get there with SpaceX deploying ~52 satellites a day in 2030 and spending ~$296B on Starmind that year alone.<br/>That&#x27;s a ton of capex but if SpaceX can monetize that capacity at $40M per MW annually then we&#x27;re talking about a potential $164B annualized revenue business that doesn&#x27;t have to compete for power on Earth.</span></font></small></p>
+<p>❤ 120 · <a href="https://x.com/StockSavvyShay/status/2132113417851031578">原帖</a></p>
+<h3>Mark Gurman (@markgurman)</h3>
+<p>iPhone Duo 非常棒，但电池续航完全达不到苹果宣称的全天/24 小时。有人体验不一样吗？</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：The iPhone Duo is fantastic but the battery life absolutely has not held up to Apple’s all-day/24 hours claims. Anyone else have a different experience here?</span></font></small></p>
+<p>❤ 1,795 · <a href="https://x.com/markgurman/status/2131871487078600944">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>中国信通院数据显示：11 月包括苹果 $AAPL 在内的外国品牌手机在华出货量同比下降 32.2%，至 470 万部。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：SHIPMENTS OF FOREIGN-BRANDED PHONES IN CHINA, INCLUDING APPLE $AAPL, FELL 32.2% FROM A YEAR EARLIER TO 4.7 MILLION IN NOVEMBER, CAICT DATA SHOW</span></font></small></p>
+<p>❤ 118 · <a href="https://x.com/wallstengine/status/2132050155365146803">原帖</a></p>
+<h3>Wall St Engine (@wallstengine)</h3>
+<p>《华尔街日报》报道：百事 $PEP 董事会正在考虑替换自 2018 年起执掌公司的 CEO 拉蒙·拉瓜尔塔（Ramon Laguarta）。</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：PEPSICO $PEP&#x27;S BOARD IS CONSIDERING REPLACEMENTS FOR CEO RAMON LAGUARTA, WHO HAS LED THE COMPANY SINCE 2018, WSJ REPORTS</span></font></small></p>
+<p>❤ 136 · <a href="https://x.com/wallstengine/status/2131873504568176874">原帖</a></p>
+<h2>中文圈杂谈</h2>
+<h3>H.E. Justin Sun 👨‍🚀 🌞 (@justinsuntron)</h3>
+<p>今晚，我的团队与各地民众一同来到 Fort Hamilton Parkway 地铁站，向 Jacky Liang 致敬，缅怀他。<br/>Jacky 是一个勤劳的厨师，是一个孝顺的儿子，也是一个慈爱的父亲。他有深爱他的家人，也有本该继续走下去的人生与光明的未来。<br/>他本该平安回家。<br/>现场每一份真挚的悼念、每一次彼此守望，都深深触动了我们。在悲痛中，我们更应携手站在一起，彼此关怀，也在不公发生时勇敢发声。<br/>此刻，我们牵挂着 Jacky 的家人、亲友，以及所有为他悲伤的人。<br/>愿 Jacky 被世人铭记。愿他的故事提醒我们以更多善意、理解与团结相待，让这份温暖穿过悲伤，继续传递下去。<br/>#JusticeForJacky #JackyLiangDay</p>
+<p>❤ 4,438 · <a href="https://x.com/justinsuntron/status/2131935989064978834">原帖</a></p>
+<h3>Leto Bao (@leto_bao)</h3>
+<p>看了 BBC 那个纪录片，其实现在工作是好找的，只是高薪的工作不好找<br/>20-23 虽然有大感冒，但真的是就业市场最疯狂的几年，疫情导致供给不足，然后又大放水，各行各业都不缺钱，开工资就跟发游戏币一样，动不动就翻倍<br/>我 20 年毕业，一直跳槽，换了5个公司，只上了几年班薪资翻了 10 倍，真的非常疯狂.... 那段时间别说炒股了，工资都花不完<br/>当时流行一个词叫「倒挂」，就是公司的老员工算上升职加薪还没应届生工资高，所以当时很多人都选择读研，以为应届生工资可以无限涨<br/>结果 AI 来了，当时很多读研的同学毕业就失业，辛辛苦苦考上研，出来工资减半，隔壁本科出来上班的同学已经升值加薪附带 3 年工作经验...<br/>而且那时候互联网公司的门槛并没有现在这么高，很多同事都是双非，现在大厂连 211 都进不了了，个人努力是赶不上学历通胀的<br/>只能说很多时候环境是大于个人努力的...</p>
+<p>❤ 354 · <a href="https://x.com/leto_bao/status/2131968717982765403">原帖</a></p>
+<h3>Leto Bao (@leto_bao)</h3>
+<p>税收是决定我是否愿意长期在这个国家生活的最重要的因素<br/>常见的分四类<br/>1. 个税高，消费税低<br/>2. 个税低，消费税高<br/>3. 两个都高<br/>4. 两个都低，靠第三种收入<br/>第一种典型就是加州，我对任何高个税的地方都不考虑，第三种就是北欧，高个税而且 VAT 有 25%，这种社会主义税收制度我也不喜欢<br/>香港是第四种，它靠卖地赚钱，我认为居住是基本人权国家不应该从这里面赚钱<br/>中国是3和4的结合，个税最高45%，消费税13%，又靠卖地赚钱，我当然也不考虑<br/>新加坡算是 2 和 4 的结合，个税很低，消费税 9% 算比较低的，政府主要收入靠储蓄投资回报，政府不是财富再分配的机构，而是创造财富的机构<br/>1 和 2 里选我也更倾向 2， 因为人只赚钱不花钱，没有享受别人的服务，就不应该被收重税，所以新加坡没有资本利得税对我来说非常重要</p>
+<p>❤ 113 · <a href="https://x.com/leto_bao/status/2132033322692091927">原帖</a></p>
+<h3>硅谷居士 (@SVScholar)</h3>
+<p>年初以来，哪些基金表现最好？<br/>截至2026年12月12日，几个主流指数基金的收益率如下：<br/>指数基金            收益率<br/>标普500             4.3%<br/>纳斯达克100      7.1%<br/>信息技术 VGT     8.2%<br/>半导体 SMH        18.6%<br/>国际股市 VXUS   4.5%<br/>沪深300指数       -7.7%<br/>黄金 GLD             -14.0%<br/>其中，沪深300指数是按照美元计价的ETF ASHR 计算的。<br/>可以看出，在股票类别，SMH、VGT的收益率遥遥领先，标普500和纳斯达克100紧随其后，沪深300敬陪末座。<br/>过去15年，这些基金的平均年化收益率如下：<br/>指数基金            收益率<br/>标普500             14.2%<br/>纳斯达克100      18.9%<br/>信息技术 VGT     21.8%<br/>半导体 SMH        26.1%<br/>国际股市 VXUS   7.3%<br/>黄金 GLD             4.9%<br/>你可以扪心自问：你的投资收益率，击败了哪些指数？又输给了哪些指数？<br/>我给我身边朋友的建议就是：如果你连大盘指数都跑不过，就别瞎折腾了，老老实实买指数基金吧。</p>
+<p>❤ 70 · <a href="https://x.com/SVScholar/status/2131826821138399517">原帖</a></p>
+<h3>PeterMallouk (@PeterMallouk)</h3>
+<p>关于沃伦·巴菲特最不可思议的一个数据：<br/>他 1600 亿美元净资产中的 98%，是在他 65 岁之后才赚到的。<br/>“我的人生就是复利的产物。”——沃伦·巴菲特</p>
+<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Here&#x27;s THE MOST incredible stat about Warren Buffett:<br/>98% of his net worth of $160 billion was generated AFTER he turned 65.<br/>&quot;My life has been a product of compound interest.&quot; - Warren Buffett</span></font></small></p>
+<p>❤ 233 · <a href="https://x.com/PeterMallouk/status/2131772815179419904">原帖</a></p>
+<hr/><p>本期共读取时间线帖子 218 条（去重后 218 条），精选 40 条。</p>]]></content:encoded></item>
 <item><title>X 早报 · 2026-12-12（周六）</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-12.html</link><guid isPermaLink="true">https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-12.html</guid><pubDate>Sat, 12 Dec 2026 06:32:06 -0800</pubDate><description>X 早报 · 2026-12-12（周六），精选 41 条</description><content:encoded><![CDATA[<h1>X 早报 · 2026-12-12（周六）</h1>
 <h2>概览</h2>
 <p>今天时间线的焦点是 OpenAI 发布 GPT-6.3 Astra：新模型首次可直接理解音视频，ChatGPT 用量上限提高至三倍、API 价格不变，并推出可连续工作数小时的 Persistent 模式；中文圈有人实测惊艳，也有人逐条批评其“三倍额度”“跑分”存在文字游戏。与此同时，《华尔街日报》披露 OpenAI 11 月几乎所有业务线都未达第四季度营收目标，企业产品落后 42%，月环比仅增长 3%；Business Insider 则称 OpenAI 瞄准 2027 年上半年 IPO。Anthropic（$ANT）将于 12 月 21 日纳入纳斯达克 100 指数，CoreWeave 被移出。市场方面，英伟达周线创下史上最长的十连阴，油价单日下跌 5.7%，Restoration Hardware 因 CEO 警告房地产衰退暴跌 23%，美国家庭净资产第三季度缩水 1.3 万亿美元；美联储理事沃勒表示 AI 相关资产回调“是资本主义的一部分”，更担心银行对 AI 融资的敞口。其他要闻包括：德勤遭黑客入侵、美国员工薪资和个人信息泄露；Meta 发布可从脑部扫描重建视频和音频的 AI 模型；谷歌暂停与 Mercor 合作；马斯克称 2028 年底前实现超级智能的概率“约 100%”；特朗普呼吁永久实行夏令时，参议院通过临时拨款法案以避免政府停摆。</p>
@@ -1041,177 +1202,4 @@
 <p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：American media, you have devoted soooo much journalistic energy to Jensen Huang’s leather jackets, tipping habits, temper, and even the childhood and upbringing of a woman with whom he allegedly had an affair, in search of EVERY conceivable flaw in his character, no matter how speculative. <br/>Yet when a Chinese father is brutally murdered, you somehow just cannot bring yourselves to mention the identity or race of the killers.<br/>Come on, this is not journalism. This is selective bullshit. And when editorial selectivity serves to obscure the reality of brutal violence, it becomes a form of moral complicity in the very evil that journalism is supposed to expose.<br/>I went to the best J-school in the US for my undergrad,  and this is NOT what we were taught about reporting, editorial integrity, or public accountability — whether in a news article or a fucking tweet. <br/>Sadly, American journalism is dead.</span></font></small></p>
 <p>❤ 2,649 · <a href="https://x.com/Valley101_Qian/status/2129411754707030497">原帖</a></p>
 <hr/><p>本期共读取时间线帖子 295 条（去重后 295 条），精选 40 条。</p>]]></content:encoded></item>
-<item><title>X 早报 · 2026-12-06（周日）</title><link>https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-06.html</link><guid isPermaLink="true">https://cyprinc.github.io/feed-txyuevt1gvme/2026-12-06.html</guid><pubDate>Sun, 06 Dec 2026 06:30:52 -0800</pubDate><description>X 早报 · 2026-12-06（周日），精选 42 条</description><content:encoded><![CDATA[<h1>X 早报 · 2026-12-06（周日）</h1>
-<h2>概览</h2>
-<p>今天时间线的主线是加密市场暴跌后的剧烈反弹：以太坊一度跌破 1,300 美元、比特币 4 周跌 43%，随后比特币从低点反弹约 15% 至 47,000 美元附近，罗伯特·清崎宣布“100% 退出加密”，十余年未动的早期比特币钱包也开始转移。引发恐慌的“加密破解”传闻有了正式说法：OpenAI 与 Anthropic 确认其未发布模型各自发现了部分互联网加密算法在数学上的弱点，但称对公众无即时威胁、不公开方法，并计划在 2027 年上半年前切换到抗量子加密，市场将其解读为“危机短期解除”。AI 算力方面，马斯克称大型 GPU 集群租金显著上涨而小集群租金下降，SpaceX 急需租用更多算力运行 Grok；AWS 把数据中心上线周期从 30 个月压缩到约 12 个月，富士康 11 月营收同比大增 49%。半导体与中美科技博弈持续：中国商务部拟将长江存储的 NAND 键合技术列入出口限制，三星同意再次上调 DRAM 基板价格，激光器短缺被视为 2027 年光模块出货的主要瓶颈。宏观上，美国就业数据在过去 22 个月中有 17 个月被下修，全球央行 10 月继续增持 40 吨黄金，日本散户 11 月购买国债规模创 2006 年以来新高；舒默宣布 2028 年不再寻求连任。</p>
-<h2>加密市场：暴跌后的反弹</h2>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：以太坊自 2023 年 1 月以来首次跌破 1,300 美元，两个月内累计下跌 55%。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: ETH falls below $1,300 for the first time since January 2023, now down -55% in 2 months.</span></font></small></p>
-<p>❤ 3,631 · <a href="https://x.com/KobeissiLetter/status/2129256484471267602">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：比特币反弹至接近 47,000 美元，较昨日低点上涨 15%。<br/>以太坊升至 1,450 美元，较昨日低点上涨 17%。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: Bitcoin rebounds toward $47,000, now up +15% from yesterday&#x27;s low.<br/>ETH rises to $1,450, now up +17% from yesterday&#x27;s low.</span></font></small></p>
-<p>❤ 3,191 · <a href="https://x.com/KobeissiLetter/status/2129556773342453873">原帖</a></p>
-<h3>Charlie Bilello (@charliebilello)</h3>
-<p>比特币在过去 4 周下跌了 43%，是史上第 4 大的 4 周跌幅。<br/>在此前 14 次最大的 4 周跌幅之后，比特币 3 年后的价格每一次都更高。<br/>这次会不一样吗？$BTC</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Bitcoin fell 43% over the last 4 weeks, its 4th biggest 4-week decline in history.<br/>Following the 14 other biggest 4-week declines, Bitcoin was higher 3 years later every single time.<br/>Is this time different? $BTC</span></font></small></p>
-<p>❤ 559 · <a href="https://x.com/charliebilello/status/2129423714525528084">原帖</a></p>
-<h3>Wall St Engine (@wallstengine)</h3>
-<p>自周三晚间以来，超过 250 个沉睡十多年的比特币钱包转移了 14,833 枚 $BTC，价值 6.7 亿美元，其中大部分挖出于 2009 年 12 月和 2010 年 1 月。<br/>另外，《富爸爸穷爸爸》作者罗伯特·清崎表示他已“100% 退出加密货币”。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：MORE THAN 250 BITCOIN WALLETS DORMANT FOR OVER A DECADE HAVE MOVED 14,833 $BTC, WORTH $670M SINCE WEDNESDAY NIGHT, MOST OF IT MINED IN DEC. 2009 &amp; JAN. 2010<br/>SEPARATELY, ‘RICH DAD POOR DAD’ AUTHOR ROBERT KIYOSAKI SAYS HE’S “100% OUT OF CRYPTO”</span></font></small></p>
-<p>❤ 189 · <a href="https://x.com/wallstengine/status/2129562368057466950">原帖</a></p>
-<h3>NoLimit (@NoLimitGains)</h3>
-<p>罗伯特·清崎花了好几年时间告诉所有人去买比特币。<br/>结果比特币腰斩，他把最后一枚币都抛了，哈哈。<br/>如果你想看一堂“崩盘时千万别这么做”的大师课，看看他的过往记录就行了。真丢人。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Robert Kiyosaki spent YEARS telling everyone to buy Bitcoin.<br/>Bitcoin gets cut in half and he dumps every last coin lol.<br/>If you want a masterclass in what NOT to do during a crash, just look at his track record. Embarrassing. https://t.co/SrDzKzzJPO</span></font></small></p>
-<p>❤ 2,713 · <a href="https://x.com/NoLimitGains/status/2129427899535274009">原帖</a></p>
-<h3>GoRemy (@GoRemy)</h3>
-<p>哥们，比特币向沃伦·巴菲特致敬的方式真有格调——把价格降了半旗。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Man, very classy tribute by Bitcoin to Warren Buffett, flying the price at half-staff like that.</span></font></small></p>
-<p>❤ 10,804 · <a href="https://x.com/GoRemy/status/2129004824658063795">原帖</a></p>
-<h3>Wall St Engine (@wallstengine)</h3>
-<p>埃隆·马斯克认同比特币“极其安全”</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：ELON MUSK AGREES BITCOIN IS &quot;EXTREMELY SAFE&quot;</span></font></small></p>
-<p>❤ 346 · <a href="https://x.com/wallstengine/status/2129511484254527677">原帖</a></p>
-<h3>Charlie Bilello (@charliebilello)</h3>
-<p>比特币什么时候会再创历史新高？<br/>$BTC</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：When will Bitcoin hit a new all-time high again? <br/>$BTC</span></font></small></p>
-<p>❤ 271 · <a href="https://x.com/charliebilello/status/2128961340253634567">原帖</a></p>
-<h3>allincrypto 熬鹰资本 🇨🇳 (@thankUcrypto)</h3>
-<p>转发<br/>在再次销声匿迹、直到有更多信息之前，最后发一篇辟谣帖。<br/>很多人似乎以为，量子计算机破解 secp256k1 的那天，有人点一下按钮，就把中本聪的全部比特币掏空，然后在五分钟内全部砸进市场。这根本不是这套东西的运作方式。<br/>假设最坏的情况：有人这个月秘密造出了一台能够破解 secp256k1 的容错量子计算机，而且它每天能破解一把私钥（这些假设本身就荒谬得离谱）<br/>实际情况是这样的：<br/>1. 不会瞬间砸盘。<br/>中本聪的约 110 万枚 BTC 并不在一个钱包里（当时 HD 钱包甚至还不存在）。它们分散在大约 22,000 个独立的 50 BTC 输出中，每个都有自己的密钥。按每天一把密钥算，扫完它们大约需要 60 年，而且每次只能动 50 BTC。第一枚币一动，全世界都能在链上看到。<br/>2. 经济账完全算不过来。<br/>在这种规模上运行 Shor 算法成本极高。为了只抢到 50 BTC，就在量子硬件和算力上多花几个数量级的钱，完全不理性，尤其是当第一次盗窃引发的恐慌就把你还想偷的剩余币的价格砸下去时。<br/>3. 即使国家级行为体不在乎烧掉数十亿来攻击比特币，只要把资金放在全新的原生 SegWit v0（bc1q）地址里（并且从不复用），公钥就被哈希藏起来了。币静静躺着的时候，量子计算机无从下手；而一台破解一把密钥要花一天的机器，无法在 10 分钟的内存池确认期间抢在你前面。<br/>恐慌情绪离谱得离谱，但现实连最初的假设都过不了</p>
-<p>❤ 1,004 · <a href="https://x.com/thankUcrypto/status/2129248495253193048">原帖</a></p>
-<h3>allincrypto 熬鹰资本 🇨🇳 (@thankUcrypto)</h3>
-<p>准备以这里高点突破做止盈，一路挂到52000。<br/>47555 47888 一路到 50555 50888-51888分批止盈利了。<br/>最后手里还会剩 150 万美金仓位和 80 个比特币现货。<br/>现在距离美股开盘，比特币应该是低开 6%。我觉得周一会反弹回补贝莱德 ETF 缺口，大概在 48700。<br/>剩下的纯粹看好更高的反弹，因为比特币的超级底部一般第一次反弹会很迅猛。这次是周线九连阴的底部反弹，历史上应该这六年没出现过周线九连阴。</p>
-<p>❤ 159 · <a href="https://x.com/thankUcrypto/status/2129577651912511714">原帖</a></p>
-<h2>AI 发现加密弱点与后量子迁移</h2>
-<h3>Wall St Engine (@wallstengine)</h3>
-<p>OpenAI 与 Anthropic 证实，其未发布的 AI 模型发现了保护互联网的部分加密算法存在弱点。<br/>两家竞争对手的研究人员在最近几个月里各自独立做出了这些发现。这些缺陷“存在于底层数学之中，而且一直存在”，但对公众并不构成即时威胁。<br/>他们已将发现报告给美国政府——这正是美国国家安全局（NSA）周三发出警告所指的事情——并且不会公开他们的方法。<br/>他们还警告说，美国实验室并不是唯一在做这类研究的机构，并正在把自己的系统迁移到抗量子加密，目标是 2027 年上半年完成，比原计划提前数年。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：OPENAI &amp; ANTHROPIC CONFIRM THEIR UNRELEASED AI MODELS FOUND WEAKNESSES IN SOME OF THE ENCRYPTION THAT PROTECTS THE INTERNET<br/>RESEARCHERS AT THE TWO RIVALS MADE THE DISCOVERIES SEPARATELY IN RECENT MONTHS. THE FLAWS ARE &quot;IN THE UNDERLYING MATHEMATICS AND HAVE ALWAYS EXISTED,&quot; BUT ARE NOT AN IMMEDIATE THREAT TO THE PUBLIC<br/>THEY REPORTED THE FINDINGS TO THE US GOVERNMENT, WHICH IS WHAT THE NSA WAS WARNING ABOUT ON WEDNESDAY, AND WON&#x27;T PUBLISH THEIR METHODS<br/>THEY ALSO WARNED THAT AMERICAN LABS AREN&#x27;T THE ONLY ONES DOING THIS RESEARCH, AND ARE MOVING THEIR OWN SYSTEMS TO QUANTUM-SAFE ENCRYPTION BY THE FIRST HALF OF 2027, YEARS AHEAD OF PLAN</span></font></small></p>
-<p>❤ 747 · <a href="https://x.com/wallstengine/status/2129268187409891445">原帖</a></p>
-<h3>Shay Boloor (@StockSavvyShay)</h3>
-<p>OpenAI 和 Anthropic 证实，他们尚未发布的 AI 模型各自独立发现了底层数学中“一直存在”的密码学弱点。<br/>两家都认为这对公众没有即时威胁，但都计划在 2027 年上半年前将自身系统过渡到后量子密码。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：OpenAI and Anthropic confirmed their unreleased AI models independently discovered cryptographic weaknesses that “have always existed” in the underlying mathematics.<br/>Neither sees an immediate threat to the public but both are targeting the first half of 2027 to transition their own systems to post-quantum cryptography.</span></font></small></p>
-<p>❤ 511 · <a href="https://x.com/StockSavvyShay/status/2129268346176917782">原帖</a></p>
-<h3>ZakuraZcash (@ZakuraZcash)</h3>
-<p>Zcash 社区已准备好应对！<br/>目前正在进行一场（加急）持币人投票，征询大家对于防范未来密码学风险的缓解措施的看法。请在美东时间 12 月 8 日（周二）早上 8 点前使用 @VizorWallet 投票。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Zcash’s community is ready to respond!<br/>Currently there is an ongoing (expedited) coinholder vote regarding sentiment on mitigations against future cryptographic risks. Please use @VizorWallet to vote before 8am EST on Tuesday, Dec 8.</span></font></small></p>
-<p>❤ 364 · <a href="https://x.com/ZakuraZcash/status/2129364079995478024">原帖</a></p>
-<h3>allincrypto 熬鹰资本 🇨🇳 (@thankUcrypto)</h3>
-<p>量子危机本身就没啥短期风险，这次 ANT 的声明可以给加密市场放松一下了。<br/>周末做空追空的资金确实不少，该见见血。</p>
-<p>❤ 414 · <a href="https://x.com/thankUcrypto/status/2129270944342634688">原帖</a></p>
-<h2>AI 算力与基础设施</h2>
-<h3>Wall St Engine (@wallstengine)</h3>
-<p>埃隆·马斯克表示，SpaceX 看到大型集群的 AI 芯片租赁价格“显著”上涨，而约 5,000 块 GPU 以下的小型集群价格则在下跌。<br/>他说 $SPCX “迫切”希望租用更多算力来运行 Grok，以便把整个 Colossus 2 超级计算机都用于训练，并请有闲置算力的人联系他们。<br/>此前 SemiAnalysis 称，英伟达顶级芯片的租赁价格在 11 月下跌了 10%，这是许多合约的首次月度下跌。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：ELON MUSK SAYS SPACEX IS SEEING AI CHIP RENTAL PRICES RISE &quot;SIGNIFICANTLY&quot; FOR LARGE CLUSTERS, EVEN AS PRICES FALL FOR SMALLER ONES UNDER ABOUT 5,000 GPUS<br/>HE SAID $SPCX &quot;DESPERATELY&quot; WANTS TO RENT MORE COMPUTE TO RUN GROK SO IT CAN USE ALL OF ITS COLOSSUS 2 SUPERCOMPUTER FOR TRAINING, AND ASKED ANYONE WITH SPARE CAPACITY TO REACH OUT<br/>IT COMES AFTER SEMIANALYSIS SAID RENTAL PRICES FOR NVIDIA&#x27;S TOP CHIPS FELL 10% IN NOVEMBER, THE FIRST MONTHLY DROP FOR MANY CONTRACTS</span></font></small></p>
-<p>❤ 790 · <a href="https://x.com/wallstengine/status/2129242102995325128">原帖</a></p>
-<h3>Shay Boloor (@StockSavvyShay)</h3>
-<p>埃隆·马斯克表示，$SPCX 看到配备高质量网络的大型集群 $NVDA GPU 租金在“显著上涨”，而约 5,000 块 GPU 以下的小型集群价格在下降。<br/>能把数千块 GPU 连接得多好，正变得和拥有多少块 GPU 一样重要。<br/>$ALAB、$AVGO、$COHR、$CRDO、$MRVL、$SITM、$ANET</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Elon Musk says $SPCX is seeing $NVDA GPU rental prices “increase significantly” for large clusters with high-quality networking while prices for smaller clusters below ~5K GPUs are declining.<br/>How well you can connect thousands of GPUs is becoming just as important as how many GPUs you own.<br/>$ALAB, $AVGO, $COHR, $CRDO, $MRVL, $SITM, $ANET</span></font></small></p>
-<p>❤ 781 · <a href="https://x.com/StockSavvyShay/status/2129242192447447412">原帖</a></p>
-<h3>Wall St Engine (@wallstengine)</h3>
-<p>亚马逊 AWS 已将建设并上线新数据中心容量的时间从 30 个月缩短到约 12 个月。<br/>2026 年 AWS 每周上线 20 个数据中心机房，每周新增数万块 AI 芯片。<br/>从 2024 年底到 2026 年底，$AMZN 的数据中心规模将翻一番。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：AMAZON&#x27;S AWS HAS CUT THE TIME TO BUILD &amp; BRING NEW DATA CENTER CAPACITY ONLINE FROM 30 MONTHS TO ABOUT 12.<br/>AWS HAS BEEN BRINGING 20 DATA CENTER ROOMS ONLINE A WEEK IN 2026, ADDING TENS OF THOUSANDS OF AI CHIPS WEEKLY.<br/>$AMZN&#x27;S FOOTPRINT WILL DOUBLE FROM END-2024 TO END-2026.</span></font></small></p>
-<p>❤ 722 · <a href="https://x.com/wallstengine/status/2129483452617834784">原帖</a></p>
-<h3>Shay Boloor (@StockSavvyShay)</h3>
-<p>$SPCX 的资本开支预计将从 2026 年的约 750 亿美元翻两番至 2027 年的约 3,020 亿美元，到 2030 年可能占据中国以外 150GW AI 算力市场约 20% 的份额。<br/>2030 年在合计资本开支中的占比：<br/>• $GOOGL 约 23%<br/>• $SPCX 约 19%<br/>• $AMZN 约 18%<br/>• $MSFT 约 18%<br/>• $META 约 14%<br/>• $ORCL 约 4%<br/>• $CRWV 约 3%<br/>• $NBIS 约 2%<br/>预计 2026 至 2030 年间，最大的几家 AI 基础设施建设者将在 AI 上投入约 6 万亿美元。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$SPCX is expected to quadruple its capex from ~$75B in 2026 to ~$302B in 2027 and could command ~20% of a 150GW AI compute market outside China by 2030.<br/>2030 share of combined CapEx: <br/>• $GOOGL ~23%<br/>• $SPCX ~19%<br/>• $AMZN ~18%<br/>• $MSFT ~18%<br/>• $META ~14%<br/>• $ORCL ~4%<br/>• $CRWV ~3%<br/>• $NBIS ~2%<br/>The largest AI infrastructure builders are projected to spend ~$6T on AI between 2026 and 2030.</span></font></small></p>
-<p>❤ 697 · <a href="https://x.com/StockSavvyShay/status/2129222558839103524">原帖</a></p>
-<h3>Jason Luongo (@JasonL_Capital)</h3>
-<p>这太疯狂了<br/>仅英伟达一家，明年预计就将为标普 500 的盈利贡献 1,620 亿美元。<br/>这相当于该指数 2027 年全部盈利增长的 27%。再加上美光，就接近一半。<br/>前 5 大公司贡献了 61%。<br/>$NVDA $MU $AVGO $AMZN $MSFT</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：This is a crazy<br/>Nvidia alone is expected to add $162 billion to S&amp;P 500 earnings next year.<br/>That&#x27;s 27% of the index&#x27;s entire earnings growth for 2027. Add Micron and it&#x27;s nearly half.<br/>The top 5 companies account for 61%.<br/>$NVDA $MU $AVGO $AMZN $MSFT</span></font></small></p>
-<p>❤ 299 · <a href="https://x.com/JasonL_Capital/status/2129320318489743828">原帖</a></p>
-<h3>Wall St Engine (@wallstengine)</h3>
-<p>苹果最大的 iPhone 组装商、英伟达最大的 AI 服务器制造商富士康表示，受 AI 服务器需求推动，11 月营收同比大增 49%，达到约 380 亿美元。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：FOXCONN, APPLE&#x27;S BIGGEST IPHONE ASSEMBLER &amp; NVIDIA&#x27;S LARGEST AI SERVER MAKER, SAYS NOVEMBER SALES JUMPED 49% FROM A YEAR EARLIER TO ABOUT $38 BILLION ON AI SERVER DEMAND</span></font></small></p>
-<p>❤ 864 · <a href="https://x.com/wallstengine/status/2129255157510664357">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>美国雇主对 AI 相关技能的需求正在飙升。<br/>Indeed 上包含 AI 相关词汇的职位占比升至创纪录的 7.8%。<br/>这一比例在过去 3 年里增长了三倍多。<br/>据 Indeed 统计，明确提及 AI 的职位名称中约 66% 现在已不属于传统科技岗位。<br/>此外，在 Indeed 上至少发布过一个提及 AI 职位的公司比例同比上升 44%。<br/>与此同时，约 53% 的在职员工表示，他们在个人生活中每周至少使用一次 AI，高于一年前的 44%。<br/>AI 正在改变美国劳动力市场。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Demand for AI-related skills among US employers is skyrocketing.<br/>The proportion of job postings on Indeed containing AI-related terms is up to a record 7.8%.<br/>This figure has more than quadrupled over the last 3 years.<br/>~66% of job titles explicitly mentioning AI are now outside traditional tech occupations, according to Indeed.<br/>Furthermore, the percentage of companies with at least one job posting on Indeed mentioning AI is up +44% YoY.<br/>Meanwhile, ~53% of employed workers now say they use AI at least once a week in their personal lives, up from 44% a year earlier.<br/>AI is transforming the US labor market.</span></font></small></p>
-<p>❤ 1,715 · <a href="https://x.com/KobeissiLetter/status/2129286935181238744">原帖</a></p>
-<h2>半导体与中美科技博弈</h2>
-<h3>Jukan @ SEMICON JAPAN (@jukan05)</h3>
-<p>我觉得这有点太天真了，Gavin……<br/>中国明年就将推出与 H200 相当的国产 GPU，并且在 HBM 上也将实现一定程度的自给自足。<br/>他们甚至计划在这些国产的“H200 等效”芯片上训练模型。<br/>除非美国允许中国购买 Blackwell GPU（GB300 级别），否则我认为中国不会接受这个提议。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：I think that’s a bit too naive, Gavin…<br/>China is already set to introduce domestically developed GPUs comparable to the H200 next year, and it will also achieve a degree of self-sufficiency in HBM.<br/>They’re even planning to train models on these domestic H200 equivalents.<br/>Unless the US allows China to buy Blackwell GPUs (GB300-class), I don’t think China will accept the offer.</span></font></small></p>
-<p>❤ 703 · <a href="https://x.com/jukan05/status/2129357983100645770">原帖</a></p>
-<h3>Serenity (@aleabitoreddit)</h3>
-<p>我认为美国近来的政策主要是透过 GPU 和 $NVDA 的视角看待一切，而这只是一个多元方程中的一部分。<br/>要真正拖慢华为和中国的 AI 能力，我认为最好的办法是从一开始就削弱它们扩大规模的能力。<br/>那就是借助欧洲、台湾、日本、韩国等盟友，针对中芯国际（SMIC）和中国科技企业的上游供应商。<br/>我认为“赢”并巩固美国主导地位的方式，是通过盟友国家（我们用关税有点得罪了它们）手中的卡脖子环节，给中国的国内能力设一个天花板。<br/>但其中的微妙之处在于，下游影响不应该波及美国自己的项目：<br/>1. 比如，如果全面禁止 Rasa/Nippon Chemical 向 $AXTI 或云南等中国衬底厂商出口红磷……<br/>你很可能会让整个光通信产业以及最终流向 $LITE / $COHR 的磷化铟衬底供应陷入瘫痪（所以这大概不是个好主意）。<br/>2. 但如果能对从欧洲到日本的垄断供应商实行晶圆/衬底批次的序列化追踪，<br/>比如日本味之素的 ABF 供应、$SOI 晶圆供应以及他们授权给中国公司的许可，确保这些不会被转用到国内项目上。<br/>再把日东纺（Nittobo）等也逐一排查一遍，你大概就能给华为昇腾 AI 集群的上游供应商设上天花板。<br/>所以在我看来，这是值得深入研究的方向。<br/>3. 还有很多细节，比如日本的 ULVAC 和设备供应商。<br/>因为它们可能是多用途的（用于机器人执行器、电动车的磁体），最终也会流入美国的人形机器人项目，同时又在助推中国以宇树（Unitree）为代表的物理 AI 建设。<br/>不过我相信美国政府在理论上的下游供应链影响/稀土等报复措施方面掌握更多信息，能想出更好的方案。<br/>太长不看：在 $NVDA GPU 出口管制之外，要真正给中国扩大国内 AI 能力设上限：<br/>我认为更应该把重点放在盟友国家的卡脖子环节上（而不是关税）。<br/>逐一审视可执行的最终用途限制，针对中芯国际、华为的上游供应商等，同时又不像全面限制那样伤害美国自身的供应链。<br/>我认为美国不多和伙伴合作、而把主要精力放在 $NVDA 上，实际上是在自我设限。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：I think US policy as of recent primarily looks at everything through the lens of GPUs + $NVDA, which is one part of a multifaceted equation.<br/>To actually slow Huawei + Chinese AI capabilities down, I would argue the best way is to cripple their ability to scale up in the first place. <br/>Targeting SMIC and Chinese tech upstream suppliers, by leveraging allies in Europe, Taiwan, Japan, Korea and others.<br/>I think the way to &quot;win&quot; and cement US dominance is putting a ceiling on Chinese domestic capabilities through chokepoints in allied countries (that we kinda pissed off with tariffs)<br/>However the nuance is downstream impact shouldn&#x27;t hit US programs:<br/>1. For example with a blanket ban on red phosphorus imports from Rasa/Nippon Chemical to Chinese substrate makers like $AXTI or Yunnan...<br/>You probably cripple the entire optical networking industry and InP substrate supply that ends up in $LITE / $COHR (so probably not a good idea).<br/>2. But if there&#x27;s some way to have serialized wafer/substrate lot tracking from monopolies in Europe to Japan.<br/>Like ABF supply from Ajinomoto in Japan, $SOI wafer supply + licenses that they gave to Chinese companies, to make sure they don&#x27;t get redirected to domestic programs.<br/>Go down the list with Nittobo and too, you probably put a ceiling over Huawei&#x27;s Ascend AI cluster upstream suppliers.<br/>So this would be something to look into more in my opinion. <br/>3. There&#x27;s a lot of nuances like Japanese ULVAC and equipment suppliers. <br/>Since they can be multi use (magnets for robot actuators, EVs), and they eventually flow into US humanoid programs. While enabling China&#x27;s physical AI buildout with Unitree.<br/>But I&#x27;m sure US gov has more in theoretical downstream supply chain impacts / retaliatory measures like rare earths and can figure out a better plan.<br/>TLDR: On top of $NVDA GPU export controls, to actually put a ceiling on China&#x27;s ability to scale up domestic AI capabilities:<br/>I&#x27;d argue it&#x27;s a good idea to put more focus on chokepoints in allied nations (rather than tariffs). <br/>Look one-by-one on enforceable end use cases restrictions that targets SMIC, Huawei upstream suppliers, etc. While not hurting US supply chains that blanket restrictions would.<br/>I think America is really limiting itself by not working more with our partners and putting primary focus on $NVDA.</span></font></small></p>
-<p>❤ 449 · <a href="https://x.com/aleabitoreddit/status/2129386922799952287">原帖</a></p>
-<h3>Jukan @ SEMICON JAPAN (@jukan05)</h3>
-<p>韩国媒体报道，中国商务部正寻求将长江存储（YMTC）的 NAND 键合技术列入该国的限制出口技术目录。<br/>上个月 25 日，日经亚洲援引多位消息人士报道，三星电子和 SK 海力士已与长江存储签署交叉授权协议，获得了使用其 Xtacking 技术部分相关专利的权利。<br/>拟议中的限制措施使商务部有可能叫停长江存储与这两家韩国芯片制造商的授权交易。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：South Korean media report that China’s Ministry of Commerce is seeking to add YMTC’s NAND bonding technology to the country’s list of technologies subject to export restrictions.<br/>On the 25th of last month, Nikkei Asia reported, citing multiple sources, that Samsung Electronics and SK hynix had signed cross-licensing agreements with YMTC, securing the right to use certain patents related to YMTC’s Xtacking technology.<br/>The proposed restrictions raise the possibility that the ministry could put the brakes on YMTC’s licensing deals with the two South Korean chipmakers.</span></font></small></p>
-<p>❤ 381 · <a href="https://x.com/jukan05/status/2129406482622124235">原帖</a></p>
-<h3>Jukan @ SEMICON JAPAN (@jukan05)</h3>
-<p>华硕和仁宝否认了日经关于英伟达要求其台湾合作伙伴暂停 AI 服务器出货的报道。两家公司均在监管文件中表示，出货一切照常。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：ASUS and Compal denied a Nikkei report that Nvidia had asked its Taiwanese partners to halt AI server shipments. Both companies said in regulatory filings that their shipments are continuing as usual.</span></font></small></p>
-<p>❤ 156 · <a href="https://x.com/jukan05/status/2129465904568394083">原帖</a></p>
-<h3>business (@business)</h3>
-<p>在 2025 年的一次采访中，英伟达 CEO 黄仁勋否认其公司的强大芯片被“转运”到中国。一年后，他向众议院某委员会承认，部分芯片已出现在中国的数据中心里。“说到 Blackwell，那是白手套服务，”@DivesTech 说，“Blackwell 芯片不可能出现在中国。”</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：In a 2025 interview, Nvidia CEO Jensen Huang denied that his company’s powerful microchips had been “diverted” to China. One year later, he admitted to a House panel that some chips have appeared in Chinese data centers. “When it comes to Blackwell, that’s the white glove service,” says @DivesTech. “Blackwell chips can’t be in China.”</span></font></small></p>
-<p>❤ 110 · <a href="https://x.com/business/status/2129285961255174332">原帖</a></p>
-<h3>Jukan @ SEMICON JAPAN (@jukan05)</h3>
-<p>韩国媒体报道，三星电子已同意为通用 DRAM 封装基板支付更高价格，而 SK 海力士仍在与供应商就进一步涨价的幅度进行谈判。<br/>三星同意向其主要基板供应商为 PC 和服务器所用的 DDR5 封装基板多支付约 15%。上半年价格已平均上涨了 10–15%，据报道下半年的涨幅还略大一些。<br/>存储厂商在同一年内两次同意基板涨价是很不寻常的。某种通用基板的价格通常会随时间下降。标准化规格使供应商很难做出产品差异化，而少数几家存储厂商占据了大部分采购量，基板供应商几乎没有议价能力。<br/>此次涨价反映出需求激增、供应难以跟上。基板厂商一直专注于扩充倒装芯片球栅阵列（FC-BGA）基板的产能，导致通用 DRAM 基板供应短缺。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Korean media report that Samsung Electronics has agreed to pay more for commodity DRAM package substrates, while SK hynix is still negotiating the size of a further increase with its suppliers.<br/>Samsung agreed to pay its major substrate suppliers around 15% more for DDR5 package substrates used in PCs and servers. Prices had already risen by an average of 10–15% in the first half of the year, and the second-half increase is reportedly slightly larger.<br/>It is unusual for memory makers to agree to two substrate price increases in the same year. The price of a given commodity substrate typically falls over time. Standardized specifications make it hard for suppliers to differentiate their products, and a handful of memory makers account for most purchases, leaving substrate suppliers with little bargaining power.<br/>The price increases reflect a surge in demand that supply has struggled to match. Substrate makers have focused on expanding capacity for flip-chip ball grid array (FC-BGA) substrates, leaving commodity DRAM substrates in short supply.</span></font></small></p>
-<p>❤ 210 · <a href="https://x.com/jukan05/status/2129535795107389527">原帖</a></p>
-<h3>Jukan @ SEMICON JAPAN (@jukan05)</h3>
-<p>据韩国媒体报道，DRAM 价格上涨推高了智能手机厂商的低功耗 DRAM（LPDDR）成本，促使 SK 海力士的客户放弃配备 24GB 内存的高价机型。因此，SK 海力士决定明年不再生产 24GB LPDDR5X 内存。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：According to Korean media reports, rising DRAM prices have pushed up the cost of low-power DRAM (LPDDR) for smartphone makers, prompting SK hynix’s customers to forgo high-priced models with 24GB of RAM. As a result, SK hynix has decided not to produce 24GB LPDDR5X memory next year.</span></font></small></p>
-<p>❤ 166 · <a href="https://x.com/jukan05/status/2129495312511492597">原帖</a></p>
-<h3>Serenity (@aleabitoreddit)</h3>
-<p>$AXTI 在瑞银会议上：<br/>- “全球真正的磷化铟核心供应商只有三家”（AXT、住友、JX）<br/>- “我们目前打交道的一些客户告诉我们，从 scale-out 到 scale-up，我们需要预期磷化铟衬底的数量增加 100 倍。”<br/>- “从所谓的第零天、也就是 2025 年（我发布这一发现的时候）到现在，需求至少增长了 10 倍。而这还只是 scale-out”<br/>“我们在 scale-out 方面都难以跟上供应”<br/>- 暗示 2027 年其子公司将在香港交易所上市（重大的估值释放）<br/>- “我们看到近封装光学（NPO）会比共封装光学（CPO）更早到来。scale-in 的开始，我们大概要看 2029 年左右”<br/>我会继续论证，从衬底到激光器，许多光学公司都将迎来独立于 AI 总资本开支的指数级增长：<br/>“我们需要预期磷化铟衬底的数量增加 100 倍”这太夸张了……之前是 10 倍，现在……进入 scale-up 后变成 100 倍。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：$AXTI at UBS: <br/>- &quot;Really, there&#x27;s only three indium phosphide core suppliers in the world&quot; (AXT, Sumitomo, JX)<br/>- &quot;Some of the people we&#x27;re dealing with right now are telling us to expect, from scale-out to scale-up, we need to be looking at 100x the number of indium phosphine substrates.&quot;<br/>- &quot;The demand between, let&#x27;s call it day zero, 2025 (when I posted discovery), the demand has gone at least 10x. And this is just scale-out&quot;<br/>&quot;We are struggling to keep up with supply on scale-out&quot;<br/>- Hints at IPO for subsidiary on Hong Kong Stock exchange in 2027 (major major valuation unlock)<br/>- &quot;We are seeing some near-packed optics coming sooner than co-packed optics. We are probably looking in the 2029 kind of range for some scale-in, the beginning of scale-in&quot;<br/>I will continue to make the argument many optical companies from substrates to lasers are going to see  exponential growth independent of aggregate AI capex:<br/>&quot;we need to be looking at 100x the number of indium phosphine substrates&quot; is absurd... you went from 10x to now... now 100x into scale up.</span></font></small></p>
-<p>❤ 484 · <a href="https://x.com/aleabitoreddit/status/2129442822977958041">原帖</a></p>
-<h3>Serenity (@aleabitoreddit)</h3>
-<p>援引 $LITE、$COHR 等公司反映的行业动态：<br/>Digitimes——“激光器短缺预计将成为 2027 年光模块出货的主要制约因素。<br/>供应在 2029 年之前不太可能显著缓解”<br/>- “2027 年全球可插拔光模块出货量将达到 1.66 亿只，以 800G 和 1.6T 产品为主。”<br/>（与 $MXL 提到的 1.6–2 亿只相近）<br/>- “2027 年可插拔光模块预计仍将是主流架构”<br/>- “即便供应商扩产，CPO 和 NPO 的日益普及预计仍将进一步推高激光器需求。”<br/>- “预计 2027 年 NPO 光端口出货 430 万个，CPO 光端口出货 350 万个。”<br/>我对功率等级有自己更细致的看法（例如 SHP 激光器很可能要远在 2029 年之后，因为瓶颈在不断演变）<br/>但很乐意分享关于时间线/出货预测的增量行业评论</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Citing industry dynamics from $LITE, $COHR, and others:<br/>Digitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027.<br/>With supply unlikely to ease significantly before 2029”<br/>- “Global shipments of pluggable optical transceivers to reach 166 million units in 2027, led by 800G and 1.6T products.”<br/>(Similar to what $MXL cited at 160-200M units)<br/>- “Pluggable transceivers are expected to remain the dominant architecture in 2027”<br/>- “Growing adoption of CPO and NPO is expected to add to laser demand even as suppliers expand production capacity.”<br/>- “forecasts shipments of 4.3 million NPO optical ports and 3.5 million CPO optical ports in 2027.“ <br/>I have my own nuanced opinions around power classes (eg. SHP lasers likely way past 2029 as bottlenecks evolve)<br/>But happy to share incremental industry commentary on duration/shipments forecasts</span></font></small></p>
-<p>❤ 160 · <a href="https://x.com/aleabitoreddit/status/2129570968603656671">原帖</a></p>
-<h2>宏观与市场</h2>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：美国就业数据在过去 22 个月中有 17 个月被下修，累计下修 816,000 个岗位。<br/>这使这一期间的平均每月下修幅度升至 -37,091 个。<br/>周五，9 月就业报告被下修 57,000 个岗位，10 月被下修 21,000 个岗位。<br/>因此，9 月和 10 月两个月合计下修 78,000 个，是自 2025 年 7 月以来第二大的两个月下修幅度。<br/>如果将目前的月均下修幅度套用到 11 月减少的 6,000 个岗位上，这一数字将降至 -43,091，为 2 月以来最大的单月降幅。<br/>这到底是怎么回事？</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: US jobs numbers have now been revised lower in 17 out of the last 22 months by a total of -816,000 jobs.<br/>This brings the average monthly downward jobs revision up to -37,091 over this period.<br/>On Friday, September&#x27;s job report was revised down by -57,000 jobs, while October&#x27;s was revised down by -21,000 jobs.<br/>As a result, the combined 2-month revision for September and October was -78,000, the 2nd-largest 2-month downward revision since July 2025.<br/>If the current monthly average were applied to November&#x27;s -6,000 job loss, it would bring the figure down to -43,091, the largest monthly decline since February.<br/>What is happening here?</span></font></small></p>
-<p>❤ 2,730 · <a href="https://x.com/KobeissiLetter/status/2129237897253384554">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：全球央行 10 月购买了 40 吨黄金，连续第 7 个月增持。<br/>此前 9 月购买了 60 吨，8 月购买了 39 吨。<br/>这也使 3 个月移动平均购买量升至 46 吨，为 2024 年 11 月以来最高。<br/>10 月的需求由中国领衔，中国官方黄金储备增加了 26 吨，其次是波兰，增加了 17 吨。<br/>2026 年至今，全球央行已购入 312 吨黄金，其中仅波兰和中国就分别购买了 140 吨和 129 吨。<br/>各国央行仍在囤积黄金。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: Global central banks purchased +40 tonnes of gold in October, marking their 7th consecutive monthly purchase.<br/>This follows +60 tonnes in September and +39 tonnes in August.<br/>This also brings the 3-month moving average of purchases up to +46 tonnes, its highest since November 2024.<br/>October&#x27;s demand was led by China, which raised its official gold reserves by +26 tonnes, followed by Poland with +17 tonnes.<br/>So far in 2026, central banks have acquired +312 tonnes of gold with Poland and China alone purchasing +140 tonnes and +129 tonnes, respectively.<br/>Central banks are still stockpiling gold.</span></font></small></p>
-<p>❤ 1,626 · <a href="https://x.com/KobeissiLetter/status/2129364184802439348">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>日本散户对国债的需求正在飙升：<br/>散户投资者 11 月购买了 2.0 万亿日元的日本国债（JGB），为 2006 年以来最大的单月购买量。<br/>这使年初至今的总额达到创纪录的 10.3 万亿日元，已比去年全年总额高出 94%。<br/>相比之下，此前的年度纪录是 2006 年创下的 7.6 万亿日元。<br/>日本散户目前持有 21.9 万亿日元的日本国债，约占总量的 2%。<br/>作为参考，日本央行持有 470 万亿日元，约占总量的 47%。<br/>在收益率历史性飙升之后，日本家庭对国内债券的需求正在上升。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Japanese retail demand for government bonds is skyrocketing:<br/>Retail investors purchased +¥2.0 trillion in Japanese government bonds (JGBs) in November, their largest monthly purchase since 2006.<br/>This brings the year-to-date total to a record ¥10.3 trillion, already +94% above last year&#x27;s full-year total.<br/>By comparison, the previous annual record was ¥7.6 trillion, set in 2006.<br/>Japanese retail investors now hold ¥21.9 trillion in JGBs, accounting for ~2% of the total.<br/>For perspective, the Bank of Japan holds ¥470 trillion, accounting for ~47% of the total.<br/>Japanese household demand for domestic bonds is rising following a historic surge in yields.</span></font></small></p>
-<p>❤ 795 · <a href="https://x.com/KobeissiLetter/status/2129336265740869820">原帖</a></p>
-<h3>Charlie Bilello (@charliebilello)</h3>
-<p>过去不同时间段的总回报……<br/>1 年：<br/>- 标普 500：+8%<br/>- 黄金：-11%<br/>- 比特币：-46%<br/>3 年：<br/>- 黄金：+85%<br/>- 标普 500：+66%<br/>- 比特币：+19%<br/>5 年：<br/>- 黄金：+113%<br/>- 标普 500：+71%<br/>- 比特币：-12%<br/>10 年：<br/>- 比特币：+6,385%<br/>- 标普 500：+292%<br/>- 黄金：+220%<br/>只要改变起止日期，你几乎可以赢下任何关于“什么是最好投资”的争论。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Total Returns over the last...<br/>1 Year:<br/>-S&amp;P 500: +8%<br/>-Gold: -11% <br/>-Bitcoin: -46%<br/>3 Years:<br/>-Gold: +85%<br/>-S&amp;P 500: +66%<br/>-Bitcoin: +19%<br/>5 Years:<br/>-Gold: +113%<br/>-S&amp;P 500: +71%<br/>-Bitcoin: -12%<br/>10 Years:<br/>-Bitcoin: +6,385%<br/>-S&amp;P 500: +292%<br/>-Gold: +220%<br/>By changing the start and end date, you can win just about any argument over what’s the best investment.</span></font></small></p>
-<p>❤ 1,834 · <a href="https://x.com/charliebilello/status/2128921231378591831">原帖</a></p>
-<h3>NoLimit (@NoLimitGains)</h3>
-<p>如果你在五年前给凯西·伍德 10,000 美元，今天大约只剩 6,800 美元。<br/>同样的 10,000 美元放进一只无聊的标普 500 基金？大约是 17,000 美元。<br/>她可是全世界最有名的基金经理之一，哈哈。<br/>她的旗舰基金仍比 2021 年下跌了 50% 以上。晨星把 ARK 列为十年来毁掉股东财富最多的基金公司榜首，金额达 143 亿美元。她还在 AI 热潮来临前，在 150 美元以下抛掉了英伟达。<br/>而她对比特币的预测一直在变。2030 年超过 100 万美元，然后是 150 万美元，再然后是 120 万美元。比特币现在在 4 万出头。<br/>谁还在把钱交给她？</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：If you gave Cathie Wood $10,000 five years ago, you&#x27;d have roughly $6,800 today.<br/>Same $10,000 in a boring S&amp;P 500 fund? Roughly $17,000.<br/>She’s one of the most famous fund manager in the world lol.<br/>Her flagship fund is still down over 50% from 2021. Morningstar put ARK at the top of its list of fund companies that destroyed the most shareholder wealth, $14.3 BILLION over a decade. She dumped Nvidia below $150 right before the AI boom.<br/>And her Bitcoin call keeps changing. Over $1M by 2030. Then $1.5M. Then $1.2M. Bitcoin is in the low 40ks now.<br/>Who is still giving her money?</span></font></small></p>
-<p>❤ 1,111 · <a href="https://x.com/NoLimitGains/status/2129452039168053305">原帖</a></p>
-<h3>The Kobeissi Letter (@KobeissiLetter)</h3>
-<p>突发：参议员查克·舒默在代表纽约州在国会任职四十多年后，将不会寻求在 2028 年连任。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：BREAKING: Senator Chuck Schumer will not seek re-election in 2028 after more than four decades representing New York in Congress.</span></font></small></p>
-<p>❤ 558 · <a href="https://x.com/KobeissiLetter/status/2129560999543869606">原帖</a></p>
-<h2>科技杂谈与中文圈</h2>
-<h3>Naval (@naval)</h3>
-<p>越是在意“这话是谁说的”，这话本身就越不重要。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：The more it matters who said it, the less it actually matters.</span></font></small></p>
-<p>❤ 9,927 · <a href="https://x.com/naval/status/1168790856041582593">原帖</a></p>
-<h3>Mark Gurman (@markgurman)</h3>
-<p>我很怀疑在 Instagram 上爆红的这款 250 美元的 Noord iPhone Duo 键盘 + 触控板保护壳是不是真的。1）iOS 不支持触控板。2）网站上的邮箱地址发信会被退回。3）找不到任何关于公司老板或员工的证据。</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：I have questions if the $250 Noord iPhone Duo Keyboard + Trackpad case that has gone viral on Instagram is real. 1) iOS has no trackpad support. 2) email address on website bounces. 3) can’t find any evidence of a company owner or employees.</span></font></small></p>
-<p>❤ 312 · <a href="https://x.com/markgurman/status/2129351925426716863">原帖</a></p>
-<h3>adilinthewild (@adilinthewild)</h3>
-<p>Black Falcon 太疯狂了，目前在 Higgsfield Arena 排名第 1。<br/>只用下面这条提示词，一次就生成了这段 45 秒的打斗视频：</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：Black Falcon is insane. Currently ranked #1 on Higgsfield Arena.<br/>One-shotted this 45-second fight with the prompt below:</span></font></small></p>
-<p>❤ 1,203 · <a href="https://x.com/adilinthewild/status/2129363479937405438">原帖</a></p>
-<h3>Shay Boloor (@StockSavvyShay)</h3>
-<p>《周六夜现场》（SNL）刚刚重现了伊丽莎白·沃伦和约翰·肯尼迪在参议院听证会上质询 $NVDA CEO 黄仁勋的场面</p>
-<p><small><font color="#666666"><span style="color:#666;font-size:85%">原文：SNL just recreated Elizabeth Warren and John Kennedy grilling $NVDA CEO Jensen Huang at his Senate hearing</span></font></small></p>
-<p>❤ 192 · <a href="https://x.com/StockSavvyShay/status/2129567965763006949">原帖</a></p>
-<h3>Tykoo @ NeurIPS 2026 🇦🇺 (@0xTykoo)</h3>
-<p>机场checkin的时候，前台让我拿电子签pdf给他看，她掏自己手机拍了一下，我好奇是拿啥软件拍的，我以为是可能有一个什么海关系统的软件或者说是微信发给他们同事，<br/>她说她用豆包拍来翻译一下，还特别自豪说她现在干啥都用豆包，豆包什么语言都能翻译，可厉害了。顺手就把我个人信息全交给豆姐了。</p>
-<p>❤ 821 · <a href="https://x.com/0xTykoo/status/2129243486872547399">原帖</a></p>
-<h3>赵纯想 (@chunxiangai)</h3>
-<p>他妈的，让 neon 把服务器成本优化到现在的一半，结果砍到了 1/4，这和土豆姐送了我几千刀有什么区别。<br/>全民大优化时代。</p>
-<p>❤ 598 · <a href="https://x.com/chunxiangai/status/2129452820650967495">原帖</a></p>
-<hr/><p>本期共读取时间线帖子 251 条（去重后 251 条），精选 42 条。</p>]]></content:encoded></item>
 </channel></rss>
